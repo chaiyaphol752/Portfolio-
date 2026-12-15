@@ -34,7 +34,7 @@ const en = {
     titleA: "AI accelerates the work.",
     titleB: "Engineering judgment decides what ships.",
     lede: "ChatGPT, Claude, local models, Python and agents are parts of one system. This page shows how they connect — and where the checks are.",
-    ctaPrimary: "Contact me",
+    ctaPrimary: "Start a project",
     ctaSecondary: "See the agent system",
     boardHeading: "The architecture",
     boardBody:
@@ -256,8 +256,8 @@ const en = {
   },
   cta: {
     title: "Interested in how I work with AI?",
-    body: "I'm open to junior IT roles and Quereinsteiger positions in AI-assisted digital work. Write to me and I'll reply with how my experience fits your team.",
-    label: "Contact me",
+    body: "The same method goes into client work: AI speeds up the drafting, and I read, test and answer for everything that ships. Tell me what you need.",
+    label: "Start a project",
   },
 };
 
@@ -274,7 +274,7 @@ const de: AiNativeContent = {
     titleA: "KI beschleunigt die Arbeit.",
     titleB: "Technisches Urteilsvermögen entscheidet, was live geht.",
     lede: "ChatGPT, Claude, lokale Modelle, Python und Agents sind Teile eines Systems. Diese Seite zeigt, wie sie verbunden sind – und wo geprüft wird.",
-    ctaPrimary: "Kontakt aufnehmen",
+    ctaPrimary: "Projekt anfragen",
     ctaSecondary: "Agent-System ansehen",
     boardHeading: "Die Architektur",
     boardBody:
@@ -318,7 +318,7 @@ const de: AiNativeContent = {
     eyebrow: "Cloud + lokal",
     title: "Jede Aufgabe zum passenden Modell.",
     lede: "Schalte die Anforderungen einer Aufgabe um. Der Router wählt Cloud-Modelle, lokale Modelle oder eine Aufteilung – nach denselben Regeln wie ein echtes System.",
-    simulation: "Architektur-Simulation – die Regeln laufen in deinem Browser. Es wird kein Modell aufgerufen.",
+    simulation: "Architektur-Simulation – die Regeln laufen in Ihrem Browser. Es wird kein Modell aufgerufen.",
     criteriaLabel: "Anforderungen der Aufgabe",
     criteria: {
       privacy: { label: "Private Daten", hint: "Kundendokumente, personenbezogene Daten" },
@@ -342,7 +342,7 @@ const de: AiNativeContent = {
     resultLabel: "Route",
     routes: {
       cloud: { title: "Cloud-Modelle", body: "Beste allgemeine Leistung. Es wird nur unkritischer Kontext gesendet." },
-      local: { title: "Lokale Modelle", body: "Daten bleiben auf deiner Infrastruktur. Kleinere Modelle, planbare Kosten." },
+      local: { title: "Lokale Modelle", body: "Daten bleiben auf Ihrer Infrastruktur. Kleinere Modelle, planbare Kosten." },
       split: { title: "Aufgeteilt: lokal + Cloud", body: "Lokale Modelle verarbeiten den privaten Kontext; in die Cloud geht nur eine bereinigte, minimale Anfrage." },
     },
     decidedBy: "Entschieden durch",
@@ -453,7 +453,7 @@ const de: AiNativeContent = {
       "Ein Claude-Code-Orchestrator hat die Arbeit nach Seiten mit klaren Dateizuständigkeiten aufgeteilt und Subagents parallel arbeiten lassen. Jede Änderung hat danach Lint, Typprüfung, Unit-Tests, einen Produktions-Build und automatisierte Browser-QA bestanden, bevor sie deployt wurde.",
   },
   key: {
-    title: "So liest du sie",
+    title: "So lesen Sie sie",
     items: [
       { id: "orchestrator", term: "Orchestrator", means: "die Koordination – plant, verteilt und entscheidet, was fertig ist" },
       { id: "agent-router", term: "Agents", means: "Fach-Agents für einzelne Aufgaben, jeweils nur mit den nötigen Tools" },
@@ -484,10 +484,10 @@ const de: AiNativeContent = {
   catalog: {
     eyebrow: "Was ich bauen kann",
     title: "KI-Systeme für echte Arbeit.",
-    lede: "Architekturmuster, die ich entwerfe und baue. Jedes wird als Konzeptsystem gezeigt – deine Version beginnt bei deinen Daten und Rahmenbedingungen.",
+    lede: "Architekturmuster, die ich entwerfe und baue. Jedes wird als Konzeptsystem gezeigt – Ihre Version beginnt bei Ihren Daten und Rahmenbedingungen.",
     badge: "Konzeptsystem",
     items: [
-      { title: "KI-Workspace", body: "Eine Weboberfläche, in der ein Team mit einem Modell arbeitet, das deine Tools und Daten nutzen kann.", flow: ["Web-UI", "LLM", "Tools", "Daten"] },
+      { title: "KI-Workspace", body: "Eine Weboberfläche, in der ein Team mit einem Modell arbeitet, das Ihre Tools und Daten nutzen kann.", flow: ["Web-UI", "LLM", "Tools", "Daten"] },
       { title: "Autonome Recherche-Pipeline", body: "Von der Frage zum belegten Bericht – mit Validierung, bevor etwas präsentiert wird.", flow: ["Ziel", "Suchen", "Sammeln", "Analysieren", "Validieren", "Bericht"] },
       { title: "Lokaler KI-Workspace", body: "Private Dokumente durchsuchen und befragen, ohne sie in die Cloud zu schicken.", flow: ["Lokales Modell", "Private Dokumente", "Embeddings", "Such-UI"] },
       { title: "Entwicklungs-Agent-System", body: "Spezialisierte Agents, die umsetzen, testen und reviewen – vom Orchestrator zusammengeführt, über CI ausgeliefert.", flow: ["Orchestrator", "Agents", "Tests", "Git", "CI", "Deploy"] },
@@ -496,8 +496,8 @@ const de: AiNativeContent = {
   },
   cta: {
     title: "Interessiert, wie ich mit KI arbeite?",
-    body: "Ich bin offen für Junior-IT-Stellen und Quereinsteiger-Positionen in KI-gestützter digitaler Arbeit. Schreiben Sie mir, und ich antworte, wie meine Erfahrung zu Ihrem Team passt.",
-    label: "Kontakt aufnehmen",
+    body: "Dieselbe Methode steckt in Kundenprojekten: KI beschleunigt die Entwürfe, und ich lese, teste und verantworte alles, was ausgeliefert wird. Schreiben Sie mir, was Sie brauchen.",
+    label: "Projekt anfragen",
   },
 };
 
@@ -512,7 +512,7 @@ const th: AiNativeContent = {
     titleA: "AI ช่วยให้งานเร็วขึ้น",
     titleB: "แต่วิจารณญาณทางวิศวกรรมตัดสินว่าอะไรพร้อมขึ้นระบบจริง",
     lede: "ChatGPT, Claude, Local Model, Python และ Agent คือชิ้นส่วนของระบบเดียวกัน หน้านี้แสดงว่าทั้งหมดเชื่อมกันอย่างไร และมีจุดตรวจสอบตรงไหน",
-    ctaPrimary: "ติดต่อ",
+    ctaPrimary: "เริ่มโปรเจกต์",
     ctaSecondary: "ดูระบบ Agent",
     boardHeading: "สถาปัตยกรรม",
     boardBody: "AI Orchestration แบบแบ่งชั้น ตั้งแต่ Input, Orchestration, โมเดล, Agent, เครื่องมือ, ข้อมูล ไปจนถึงการควบคุมและส่งมอบ สร้างด้วยสคริปต์ Python จาก Topology ที่กำหนด Type ไว้ เลือกองค์ประกอบใดก็ได้เพื่อดูเส้นทาง",
@@ -733,8 +733,8 @@ const th: AiNativeContent = {
   },
   cta: {
     title: "สนใจวิธีทำงานกับ AI ไหม",
-    body: "เปิดรับตำแหน่ง IT ระดับ Junior และงาน Quereinsteiger สายงานดิจิทัลที่ใช้ AI เขียนมาได้เลย แล้วจะตอบกลับว่าประสบการณ์เข้ากับทีมของคุณอย่างไร",
-    label: "ติดต่อ",
+    body: "งานลูกค้าก็ใช้วิธีเดียวกัน AI ช่วยให้ร่างงานเร็วขึ้น ส่วนการอ่าน ทดสอบ และรับผิดชอบทุกอย่างที่ส่งมอบยังเป็นหน้าที่ของคน เล่าได้เลยว่าต้องการอะไร",
+    label: "เริ่มโปรเจกต์",
   },
 };
 

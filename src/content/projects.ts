@@ -63,7 +63,7 @@ const en = {
     title: "How to read these labels",
     body: "Live Projects are deployed and really used. Prototypes work but are not production software. Experimental Projects were built to explore a technology and to learn — they prove how I work, not that the idea is a product. Only links that really exist are shown.",
   },
-  cta: { title: "Looking for a team member?", body: "I'm open to junior IT roles and Quereinsteiger positions in web development, automation and AI-assisted digital work. Write to me and I'll reply with how my experience fits your team." },
+  cta: { title: "Need something like this built?", body: "A website, a feature or a small automation. Describe it in a few lines and I'll reply with questions or a first outline of the scope." },
   projects: {
     "wat-charoen-dham": {
       tagline: "Real-world website for a Buddhist organization in Germany — built and maintained with AI-assisted development.",
@@ -205,7 +205,7 @@ const de: ProjectsContent = {
     title: "So sind die Labels zu lesen",
     body: "Live-Projekte sind deployt und wirklich in Nutzung. Prototypen funktionieren, sind aber keine Produktionssoftware. Experimentelle Projekte entstanden, um eine Technologie zu erkunden und zu lernen – sie zeigen, wie ich arbeite, nicht, dass die Idee ein Produkt ist. Es werden nur Links gezeigt, die wirklich existieren.",
   },
-  cta: { title: "Auf der Suche nach einem Teammitglied?", body: "Ich bin offen für Junior-IT-Stellen und Quereinsteiger-Positionen in Webentwicklung, Automatisierung und KI-gestützter digitaler Arbeit. Schreiben Sie mir, und ich antworte, wie meine Erfahrung zu Ihrem Team passt." },
+  cta: { title: "Brauchen Sie etwas in dieser Art?", body: "Eine Website, eine Funktion oder eine kleine Automatisierung. Beschreiben Sie es in ein paar Zeilen, und ich antworte mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs." },
   projects: {
     "wat-charoen-dham": {
       tagline: "Echte Website für eine buddhistische Organisation in Deutschland – gebaut und gepflegt mit KI-gestützter Entwicklung.",
@@ -345,7 +345,7 @@ const th: ProjectsContent = {
     title: "วิธีอ่านป้ายกำกับ",
     body: "โปรเจกต์ที่ใช้งานจริงคือสิ่งที่ Deploy แล้วและมีคนใช้จริง ต้นแบบทำงานได้แต่ไม่ใช่ซอฟต์แวร์ระดับ Production โปรเจกต์ทดลองสร้างขึ้นเพื่อสำรวจเทคโนโลยีและเรียนรู้ มันแสดงให้เห็นวิธีทำงาน ไม่ได้บอกว่าไอเดียนั้นคือผลิตภัณฑ์ จะแสดงเฉพาะลิงก์ที่มีอยู่จริงเท่านั้น",
   },
-  cta: { title: "กำลังหาคนเข้าทีมอยู่ไหม", body: "เปิดรับตำแหน่ง IT ระดับ Junior และงาน Quereinsteiger สายพัฒนาเว็บ ระบบอัตโนมัติ หรืองานดิจิทัลที่ใช้ AI เขียนมาได้เลย แล้วจะตอบกลับว่าประสบการณ์เข้ากับทีมของคุณอย่างไร" },
+  cta: { title: "อยากได้งานแบบนี้บ้างไหม", body: "เว็บไซต์ ฟีเจอร์ หรือระบบอัตโนมัติขนาดเล็ก เล่ามาสั้น ๆ ไม่กี่บรรทัด แล้วจะตอบกลับพร้อมคำถามหรือโครงร่างขอบเขตงานเบื้องต้น" },
   projects: {
     "wat-charoen-dham": {
       tagline: "เว็บไซต์ใช้งานจริงขององค์กรพุทธในเยอรมนี สร้างและดูแลด้วยการพัฒนาโดยมี AI ช่วย",

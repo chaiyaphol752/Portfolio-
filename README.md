@@ -1,31 +1,50 @@
-# Chaiyaphol — AI-assisted Digital Builder · IT Quereinsteiger
+# Chaiyaphol — Freelance web developer
 
-A recruiter-focused portfolio in English, German and Thai with a real backend. It positions an IT Quereinsteiger honestly: real projects are labelled **Live**, **Prototype** or **Experiment**; AI usage is transparent ("AI accelerates the work, I decide what ships"); and every enquiry runs through a real contact pipeline that delivers messages by email.
+A freelance landing site in English, German and Thai, built for clients who find a freelancer on Upwork, on Fastwork or directly. It leads with the offer, shows a sample of the written scope a client gets before work starts, and backs each claim with a link the visitor can check. Projects are labelled **Live**, **Prototype** or **Experiment**, AI use is stated openly, and every enquiry runs through a real contact pipeline that delivers by email.
 
 Live: https://chap-dev-profi.vercel.app
 
 | Page | Route | What it shows |
 |------|-------|---------------|
-| Home | `/` | Positioning, strengths, how I use AI, proof of work |
-| Projects | `/projects` | Live projects, prototypes and experiments (clearly labelled) |
+| Home | `/` | Offer, sample scope sheet, checkable proof, services, selected work, process, ways to hire, FAQ |
+| Work | `/projects` | Live projects, prototypes and experiments (clearly labelled) |
+| About | `/about` | Background, education, languages and how work gets done |
+| Contact | `/contact` | Project enquiry form, email and phone |
+| Privacy | `/privacy` | What the site does with data; names the delivery channels actually configured |
+| Marketplace editions | `/via/upwork`, `/via/fastwork` | The home page without any contact details (see below) |
 | Skills | `/capabilities` | Practical skills and explorations as one connected network |
 | AI systems | `/ai-native` | Python-generated circuit, cloud/local routing, bounded autonomy, multi-agent development |
 | Case studies | `/case-studies` | Problem → constraints → decisions → architecture → testing → deployment |
 | Lab | `/lab` | Four working tools: API request inspector, JSON inspector, responsive preview, colour tokens |
 | Systems | `/systems` | The real architecture of this site, live `/api/health`, public GitHub data |
 | Console | `/command-center` | Live status, stack, routes, safe terminal and Cmd/Ctrl+K palette |
-| About | `/about` | Background, education, languages and how work gets done |
-| Contact | `/contact` | Message form, email and phone |
 
 Every page exists under `/en`, `/de` and `/th`. Copy is stored locally; nothing is translated at runtime.
 
+## Marketplace editions
+
+Upwork does not allow sharing contact details before a contract starts, including through links on a profile. So this site has a second edition of the home page for use on marketplace profiles and in proposals:
+
+- `/en/via/upwork`, `/de/via/upwork`, `/th/via/upwork`
+- `/en/via/fastwork`, `/de/via/fastwork`, `/th/via/fastwork`
+
+These pages show the offer, proof, services, work and process, but no email address, no phone number, no contact form and no links into pages that carry them. They are `noindex`. `scripts/e2e.mjs` checks the HTML for leaked contact details.
+
+To show "Continue on Upwork / Fastwork" buttons, set the profile URLs in `src/config/profile.ts` (`platforms.upwork`, `platforms.fastwork`). Left `undefined`, the pages explain how platform contracts work but show no button.
+
 ## Design
 
-Dark-only by design ("Editorial Instrument — Night"): semantic tokens in `src/app/globals.css` drive one consistent dark system with a single coral accent. No theme toggle, no light sections. Motion respects `prefers-reduced-motion`.
+"Paperwork": the site is a freelancer's project file. A light bond-paper page, blue-black ink, white sheets with a carbon-copy yellow underneath, and one rubber stamp. Semantic tokens live in `src/app/globals.css`; the `.night` class is a dark scope for technical surfaces. Headings use Bai Jamjuree and body text Sarabun (both cover Latin and Thai), self-hosted through `next/font`. Motion respects `prefers-reduced-motion`.
+
+## Before relying on the claims
+
+The home page and FAQ make commitments on your behalf: a written scope and quote before work starts, a preview link at every milestone, the code handed over in the client's own account, and fixes for anything that does not work as the scope describes. Read `src/content/home.ts` and change anything you do not want to promise. No prices, durations, client counts or reviews are stated anywhere; a test (`src/components/pages/home/content.test.ts`) fails if one is added by accident.
+
+The privacy notice (`src/content/privacy.ts`) describes what the code does. It is not legal advice, and it is not an Impressum: a site offering services from Germany normally needs one with a postal address. Add it before promoting the site.
 
 ## Edit your information
 
-Personal and contact details live only in **`src/config/profile.ts`**: name, headline, availability, location, email, phone, GitHub / LinkedIn links and the source repository. Setting `availability` to `"limited"` or `"closed"` updates the employment indicator everywhere. Optional links left `undefined` are hidden.
+Personal and contact details live only in **`src/config/profile.ts`**: name, headline, availability, location, email, phone, GitHub / LinkedIn links, marketplace profile URLs and the source repository. Setting `availability` to `"limited"` or `"closed"` updates the availability indicator everywhere. Optional links left `undefined` are hidden.
 
 Page copy is in `src/content/*.ts`, one typed module per page with `en`, `de` and `th`. The type comes from the English copy, so a missing translation fails the type check. Project data (status, categories, stack, links) lives in `src/components/pages/projects/data.ts`.
 
@@ -49,7 +68,9 @@ Browser form (client-side Zod check)
   → typed result             success · invalid · rate-limited · unavailable · error
 ```
 
-- A submission succeeds when at least one channel accepts it. If nothing is configured, the form says so and shows email and phone instead of pretending.
+- A submission succeeds when at least one channel accepts it. If none does, the same message can be sent again: a failed attempt is not remembered as a duplicate.
+- Without JavaScript the form cannot submit; email and phone stay visible next to it.
+- If nothing is configured, the form says so and shows email and phone instead of pretending.
 - Email HTML escapes all user input; the subject line is stripped of line breaks.
 - With a sender on a verified domain (`CONTACT_FROM_EMAIL`), visitors also get a localized acknowledgement. It never affects whether the owner notification counts as delivered, and it is skipped if it would mail the owner's own inbox.
 - `RESEND_API_KEY` is read only on the server (`server-only` module).
@@ -100,12 +121,12 @@ Keep `node_modules` off exFAT/FAT drives; they do not support the symlinks npm n
 npm run generate:circuit
 npm run lint
 npm run typecheck
-npm test             # Vitest: i18n, routing, validation, email, delivery, circuit, lab tools, terminal, capability graph
+npm test             # Vitest: content rules, i18n, routing, validation, contact action, email, delivery, circuit, lab tools, terminal
 npm run build
 
 # Against a running production server (npm run build && npm start -- -p 3100):
 BASE_URL=http://localhost:3100 node scripts/qa.mjs     # screenshots, console errors, horizontal overflow
-BASE_URL=http://localhost:3100 node scripts/e2e.mjs    # functional checks
+BASE_URL=http://localhost:3100 node scripts/e2e.mjs    # functional checks, incl. no contact details on /via/* pages
 ```
 
 ## Deployment
@@ -121,16 +142,19 @@ Projects are labelled **Live Project**, **Prototype**, **Experimental Project**,
 ```
 src/
   app/
-    [locale]/            one folder per page, layout, 404
+    [locale]/
+      layout.tsx         document shell (fonts, metadata)
+      (site)/            pages with full navigation, footer and contact details
+      (platform)/via/    marketplace editions without contact details
     actions/contact.ts   contact Server Action
     api/health/          health Route Handler
     sitemap.ts robots.ts manifest.ts
   components/
     shell/               header, menu, language switcher, command palette, footer
-    ui/                  buttons, availability, contact actions, CTA band
+    ui/                  buttons, availability, contact actions, CTA band, stamp
     circuit/             interactive renderer for the generated circuit
     pages/<page>/        components owned by each page
-  config/                profile.ts (personal info), pages.ts (routes)
+  config/                profile.ts (personal info), pages.ts (routes), evidence.ts (proof links)
   content/               typed EN/DE/TH copy
   generated/             Python-generated circuit JSON (+ test)
   i18n/                  locales, routing helpers

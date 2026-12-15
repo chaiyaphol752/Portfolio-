@@ -381,11 +381,11 @@ const de: CommandCenterContent = {
     placeholder: "Befehl eingeben, z. B. help",
     submit: "Ausführen",
     quick: "Probier mal",
-    intro: "Sicheres, schreibgeschütztes Terminal. Mit help siehst du alle Befehle.",
+    intro: "Sicheres, schreibgeschütztes Terminal. Mit help sehen Sie alle Befehle.",
     messages: {
       helpTitle: "Verfügbare Befehle",
       helpHint: "Tab vervollständigt. Pfeil hoch und runter blättern durch den Verlauf.",
-      unknown: "Befehl nicht gefunden: {command}. Mit help siehst du alle Befehle.",
+      unknown: "Befehl nicht gefunden: {command}. Mit help sehen Sie alle Befehle.",
       openArg: "seite",
       openUsage: "Aufruf: open <seite>. Seiten: {pages}.",
       openUnknown: "Keine Seite namens „{name}“. Seiten: {pages}.",

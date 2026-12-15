@@ -293,9 +293,12 @@ function Browser({ host, children, dark }: { host: string; children: React.React
     <div className={clsx("overflow-hidden rounded-md border", dark ? "border-night-line bg-night" : "border-ink bg-paper")}>
       <div className={clsx("flex items-center gap-1.5 border-b px-3 py-2", dark ? "border-night-line bg-night-2" : "border-ink/30 bg-paper-2")}>
         {[0, 1, 2].map((i) => (
-          <span key={i} className={clsx("size-2 rounded-full", dark ? "bg-night-line" : "bg-ink/25")} />
+          <span key={i} className={clsx("size-2 shrink-0 rounded-full", dark ? "bg-night-line" : "bg-ink/25")} />
         ))}
-        <span className={clsx("mono ml-2 truncate rounded-sm px-2 py-0.5 text-[0.62rem]", dark ? "bg-night text-night-mute" : "bg-paper text-ink-3")}>{host}</span>
+        {/* A minmax(0, 1fr) track keeps a long address from setting the minimum width of the whole frame. */}
+        <span className="ml-2 grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)] justify-items-start">
+          <span className={clsx("mono max-w-full truncate rounded-sm px-2 py-0.5 text-[0.62rem]", dark ? "bg-night text-night-mute" : "bg-paper text-ink-3")}>{host}</span>
+        </span>
       </div>
       {children}
     </div>
@@ -309,10 +312,12 @@ interface Props {
   labels: { before: string; after: string };
   /** Hide the phone frame, e.g. in narrow layouts. */
   phone?: boolean;
+  /** Real address of a deployed project. Without it the frame shows a made-up ".example" host. */
+  liveUrl?: string;
 }
 
-export function ProjectPreview({ name, variant, caption, labels, phone = true }: Props) {
-  const host = `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.example`;
+export function ProjectPreview({ name, variant, caption, labels, phone = true, liveUrl }: Props) {
+  const host = liveUrl ? new URL(liveUrl).host : `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.example`;
 
   if (variant === "circuit") {
     return (

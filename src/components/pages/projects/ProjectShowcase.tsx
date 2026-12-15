@@ -110,7 +110,7 @@ function Title({ project, t, size = "h1", dark }: { project: ProjectMeta; t: Pro
 export function ProjectShowcase(props: Props) {
   const { project, t } = props;
   const caption = project.preview === "circuit" ? t.detail.circuitNote : t.detail.previewNote;
-  const preview = (phone = true) => <ProjectPreview name={project.name} variant={project.preview} caption={caption} labels={t.detail} phone={phone} />;
+  const preview = (phone = true) => <ProjectPreview name={project.name} variant={project.preview} caption={caption} labels={t.detail} phone={phone} liveUrl={project.links.find((l) => l.kind === "live")?.url} />;
   const labelledBy = `project-${project.id}-title`;
 
   switch (project.layout) {

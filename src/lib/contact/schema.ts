@@ -2,7 +2,9 @@
 import * as z from "zod/mini";
 import { locales } from "@/i18n/config";
 
-export const enquiryTypes = ["job-opportunity", "internship", "collaboration", "feedback", "other"] as const;
+/** What the visitor wants done. The first four match the scope-sheet types on the home page. */
+export const enquiryTypes = ["website", "redesign", "feature", "automation", "other"] as const;
+export type EnquiryType = (typeof enquiryTypes)[number];
 
 /**
  * Error messages are stable codes, not sentences: the client maps each code to

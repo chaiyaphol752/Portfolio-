@@ -6,11 +6,13 @@ import { profile } from "@/config/profile";
 import { common } from "@/content/common";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { HomeHero } from "@/components/pages/home/HomeHero";
-import { FeaturedProjects } from "@/components/pages/home/FeaturedProjects";
-import { Services } from "@/components/pages/home/Services";
-import { AiTeaser } from "@/components/pages/home/AiTeaser";
-import { Process } from "@/components/pages/home/Process";
-import { WorkTeaser } from "@/components/pages/home/WorkTeaser";
+import { ProofLedger } from "@/components/pages/home/ProofLedger";
+import { ServicesSection } from "@/components/pages/home/ServicesSection";
+import { SelectedWork } from "@/components/pages/home/SelectedWork";
+import { ProcessSection } from "@/components/pages/home/ProcessSection";
+import { PlatformsSection } from "@/components/pages/home/PlatformsSection";
+import { AboutBrief } from "@/components/pages/home/AboutBrief";
+import { Faq } from "@/components/pages/home/Faq";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -21,17 +23,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { ...buildMetadata({ locale, slug: "", title, description }), title: { absolute: `${profile.name} — ${title}` } };
 }
 
+/**
+ * Offer and paperwork, then proof, then the detail a client asks for in order:
+ * what, shown where, how it runs, how payment is protected, who, and the first questions.
+ */
 export default async function HomePage({ params }: Props) {
   const locale = await resolveLocale(params);
   const c = homeContent[locale];
   return (
     <>
       <HomeHero locale={locale} />
-      <FeaturedProjects locale={locale} />
-      <Services locale={locale} />
-      <AiTeaser locale={locale} />
-      <Process locale={locale} />
-      <WorkTeaser locale={locale} />
+      <ProofLedger locale={locale} />
+      <ServicesSection locale={locale} />
+      <SelectedWork locale={locale} />
+      <ProcessSection locale={locale} />
+      <PlatformsSection locale={locale} />
+      <AboutBrief locale={locale} />
+      <Faq locale={locale} />
       <CtaBand locale={locale} title={c.closing.title} body={c.closing.body} label={common[locale].cta.startProject} />
     </>
   );

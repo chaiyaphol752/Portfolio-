@@ -9,15 +9,16 @@ export function CtaBand({ locale, label, title, body }: { locale: Locale; label?
   const t = common[locale];
   return (
     <section className="night" aria-labelledby="cta-title">
-      <div className="container-page section grid gap-10 lg:grid-cols-12 lg:items-end">
+      <div className="container-page section grid gap-x-14 gap-y-8 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-7">
-          <p className="eyebrow mb-6">{t.band.eyebrow}</p>
-          <h2 id="cta-title" className="h1">{title ?? t.band.title}</h2>
+          <h2 id="cta-title" className="h1">
+            {title ?? t.band.title}
+          </h2>
+          <p className="mt-4 max-w-[52ch] text-[1.05rem] text-night-mute">{body ?? t.band.body}</p>
         </div>
         <div className="lg:col-span-5">
-          <p className="mb-8 max-w-[46ch] text-night-mute">{body ?? t.band.body}</p>
           <ButtonLink href={localizedPath(locale, "contact")}>{label ?? t.cta.startProject}</ButtonLink>
-          <ContactActions t={t} dark className="mt-6" />
+          <ContactActions t={t} className="mt-5" />
         </div>
       </div>
     </section>

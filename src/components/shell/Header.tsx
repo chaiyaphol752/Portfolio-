@@ -2,86 +2,79 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Search } from "lucide-react";
 import { clsx } from "clsx";
-import { getPageBySlug, pages } from "@/config/pages";
+import { getPageBySlug } from "@/config/pages";
 import { localizedPath, parsePathname } from "@/i18n/routing";
 import type { Locale } from "@/i18n/config";
 import type { CommonContent } from "@/content/common";
+import { BrandMark } from "@/components/brand/BrandMark";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { IndexMenu } from "./IndexMenu";
-import { openCommandPalette } from "./CommandPalette";
 
 interface Props {
   locale: Locale;
   t: CommonContent;
   brandName: string;
-  monogram: string;
   available: boolean;
 }
 
-export function Header({ locale, t, brandName, monogram, available }: Props) {
+/**
+ * Four destinations a client looks for (what, proof, how, who) and one action.
+ * Everything else lives in the menu, the footer and the Ctrl+K palette.
+ */
+export function Header({ locale, t, brandName, available }: Props) {
   const pathname = usePathname();
   const slug = parsePathname(pathname).slug.split("/")[0] ?? "";
   const currentId = getPageBySlug(slug)?.id ?? "home";
+  const home = localizedPath(locale);
+
+  const links = [
+    { key: "services", href: `${home}#services`, label: t.navExtra.services, active: false },
+    { key: "projects", href: localizedPath(locale, "projects"), label: t.nav.projects, active: currentId === "projects" },
+    { key: "process", href: `${home}#process`, label: t.navExtra.process, active: false },
+    { key: "about", href: localizedPath(locale, "about"), label: t.nav.about, active: currentId === "about" },
+  ];
 
   return (
-    <header
-      className="site-header sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-[2px]"
-    >
-      <div className="container-page flex h-[var(--header-h)] items-center justify-between gap-4">
-        <Link href={localizedPath(locale)} className="flex items-center gap-3" aria-label={`${brandName} — ${t.brandLabel}`}>
-          <span aria-hidden className="relative grid size-8 place-items-center rounded-full bg-ink font-display text-base italic text-paper">
-            {monogram}
-            {available && <span className="absolute -right-0.5 -top-0.5 size-2.5 rounded-full border-2 border-paper bg-signal" />}
-          </span>
+    <header className="site-header sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-sm">
+      <div className="container-page flex h-[var(--header-h)] items-center gap-3">
+        <Link href={home} className="flex items-center gap-2.5" aria-label={`${brandName} — ${t.brandLabel}`}>
+          <BrandMark className="size-7 shrink-0" />
           <span className="hidden leading-none xs:block">
-            <span className="block text-[0.9rem] font-semibold tracking-tight">{brandName}</span>
-            <span className="mono mt-1 block text-[0.62rem] uppercase tracking-[0.14em] text-ink-3">{t.brandTag}</span>
+            <span className="block font-display text-[1.02rem] font-semibold tracking-[-0.01em]">{brandName}</span>
+            <span className="mt-1 hidden items-center gap-1.5 text-[0.74rem] text-ink-3 md:flex">
+              {available && <span aria-hidden className="size-1.5 rounded-full bg-signal" />}
+              {t.brandTag}
+            </span>
           </span>
         </Link>
 
-        <nav aria-label={t.primaryNav} className="hidden lg:block">
-          <ul className="flex items-center gap-1">
-            {pages
-              .filter((p) => p.primary && p.listed)
-              .map((p) => {
-                const active = p.id === currentId;
-                return (
-                  <li key={p.id}>
-                    <Link
-                      href={localizedPath(locale, p.slug)}
-                      aria-current={active ? "page" : undefined}
-                      className={clsx(
-                        "relative inline-flex h-9 items-center whitespace-nowrap px-2 text-[0.88rem] transition-colors xl:px-3",
-                        active ? "text-ink" : "text-ink-2 hover:text-ink",
-                      )}
-                    >
-                      {t.nav[p.id]}
-                      <span aria-hidden className={clsx("absolute inset-x-2 bottom-1 h-px xl:inset-x-3", active ? "bg-accent" : "bg-transparent")} />
-                    </Link>
-                  </li>
-                );
-              })}
+        <nav aria-label={t.primaryNav} className="ml-auto hidden lg:block">
+          <ul className="flex items-center">
+            {links.map((l) => (
+              <li key={l.key}>
+                <Link
+                  href={l.href}
+                  aria-current={l.active ? "page" : undefined}
+                  className={clsx(
+                    "inline-flex h-10 items-center whitespace-nowrap px-3 font-display text-[0.92rem] font-medium underline-offset-[0.4em] decoration-[1.5px] hover:underline",
+                    l.active ? "text-ink underline" : "text-ink-2 hover:text-ink",
+                  )}
+                >
+                  {l.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={openCommandPalette}
-            aria-label={t.commandPalette.hint}
-            title={`${t.commandPalette.hint} (${t.commandPalette.shortcut})`}
-            className="hidden size-10 items-center justify-center rounded-full border border-line hover:border-ink md:inline-flex lg:hidden xl:inline-flex"
-          >
-            <Search className="size-4" aria-hidden />
-          </button>
-          <LanguageSwitcher locale={locale} label={t.language} className="hidden md:block" />
+        <div className="ml-auto flex items-center gap-2 lg:ml-3">
+          <LanguageSwitcher locale={locale} label={t.language} className="hidden sm:block" />
           <IndexMenu locale={locale} t={t} />
           <Link
             href={localizedPath(locale, "contact")}
             aria-current={currentId === "contact" ? "page" : undefined}
-            className="btn btn-primary !min-h-11 !gap-2 !px-3.5 !py-0 text-[0.82rem] sm:!min-h-10 sm:!px-4 sm:text-[0.85rem]"
+            className="btn btn-primary !min-h-11 !px-3.5 !text-[0.86rem] sm:!px-4 sm:!text-[0.9rem]"
           >
             {t.startProject}
           </Link>

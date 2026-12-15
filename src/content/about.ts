@@ -3,13 +3,13 @@ import type { Localized } from "@/i18n/config";
 const en = {
   meta: {
     title: "About",
-    description: "Chaiyaphol — IT Quereinsteiger in Germany. Practical experience building web, app and automation projects with AI-assisted workflows. Honest, test-driven and quick to learn.",
+    description: "Chaiyaphol, freelance web developer in Germany. Came to software from another field; builds and looks after websites and small automations, tested and documented, in English, German and Thai.",
   },
   hero: {
     eyebrow: "About",
     greeting: "Hi, I'm {name}.",
-    title: "IT Quereinsteiger. Digital builder. Always learning.",
-    lede: "I'm transitioning into IT and building real digital projects along the way — websites, an Android app prototype, automations and AI-assisted experiments. My strength is turning an idea into a working prototype: defining requirements clearly, using AI tools effectively, testing the result and improving it iteratively.",
+    title: "Freelance developer. Career changer. Careful by habit.",
+    lede: "I came to software from another field and learned by building real things: a live website for an association in Germany, this site, an Android app prototype, automations and AI-assisted experiments. What I'm good at is turning a rough idea into something that works: clear requirements, AI tools used with care, real testing, and improvement in short rounds.",
   },
   facts: {
     title: "At a glance",
@@ -17,7 +17,7 @@ const en = {
     focus: "Focus",
     focusValue: "Web development, automation & AI-assisted digital work",
     languages: "Site languages",
-    availability: "Looking for",
+    availability: "Availability",
     education: "Education",
     contact: "Contact",
     code: "Code",
@@ -66,7 +66,7 @@ const en = {
     ],
   },
   working: {
-    eyebrow: "In a team",
+    eyebrow: "Working together",
     title: "What you can expect.",
     items: [
       { title: "Clear communication", body: "I ask when something is unclear, write down what was agreed and keep progress visible." },
@@ -76,8 +76,8 @@ const en = {
     ],
   },
   closing: {
-    title: "Open to employment opportunities in IT, Web & AI-assisted digital work.",
-    body: "Junior roles, Quereinsteiger positions, internships or collaborations. Write to me and I'll reply with how my experience fits.",
+    title: "Have a project in mind?",
+    body: "A new website, a redesign, a feature or a small automation. Describe it in a few lines and I'll reply with questions or a first outline of the scope.",
   },
 };
 
@@ -86,13 +86,13 @@ export type AboutContent = typeof en;
 const de: AboutContent = {
   meta: {
     title: "Über mich",
-    description: "Chaiyaphol – IT-Quereinsteiger in Deutschland. Praktische Erfahrung im Bau von Web-, App- und Automatisierungsprojekten mit KI-gestützten Workflows. Ehrlich, testgetrieben und schnell im Lernen.",
+    description: "Chaiyaphol, Freelance-Webentwickler in Deutschland. Quereinsteiger; baut und betreut Websites und kleine Automatisierungen, getestet und dokumentiert, auf Deutsch, Englisch und Thai.",
   },
   hero: {
     eyebrow: "Über mich",
     greeting: "Hallo, ich bin {name}.",
-    title: "IT-Quereinsteiger. Digital Builder. Immer am Lernen.",
-    lede: "Ich steige in die IT ein und baue auf dem Weg echte digitale Projekte – Websites, einen Android-App-Prototyp, Automatisierungen und KI-gestützte Experimente. Meine Stärke ist, aus einer Idee einen funktionierenden Prototyp zu machen: Anforderungen klar definieren, KI-Werkzeuge wirksam einsetzen, das Ergebnis testen und iterativ verbessern.",
+    title: "Freelance-Entwickler. Quereinsteiger. Sorgfältig aus Gewohnheit.",
+    lede: "Ich bin als Quereinsteiger zur Softwareentwicklung gekommen und habe an echten Projekten gelernt: einer Live-Website für einen Verein in Deutschland, dieser Website, einem Android-App-Prototyp, Automatisierungen und KI-gestützten Experimenten. Meine Stärke ist, aus einer groben Idee etwas Funktionierendes zu machen: klare Anforderungen, sorgfältig eingesetzte KI-Werkzeuge, echte Tests und Verbesserung in kurzen Runden.",
   },
   facts: {
     title: "Auf einen Blick",
@@ -100,7 +100,7 @@ const de: AboutContent = {
     focus: "Schwerpunkt",
     focusValue: "Webentwicklung, Automatisierung & KI-gestützte digitale Arbeit",
     languages: "Sprachen dieser Website",
-    availability: "Auf der Suche nach",
+    availability: "Verfügbarkeit",
     education: "Bildung",
     contact: "Kontakt",
     code: "Code",
@@ -149,7 +149,7 @@ const de: AboutContent = {
     ],
   },
   working: {
-    eyebrow: "Im Team",
+    eyebrow: "Zusammenarbeit",
     title: "Was Sie erwarten können.",
     items: [
       { title: "Klare Kommunikation", body: "Ich frage nach, wenn etwas unklar ist, halte Vereinbarungen schriftlich fest und mache Fortschritt sichtbar." },
@@ -159,21 +159,21 @@ const de: AboutContent = {
     ],
   },
   closing: {
-    title: "Offen für Anstellungen in IT, Web & KI-gestützter digitaler Arbeit.",
-    body: "Junior-Stellen, Quereinsteiger-Positionen, Praktika oder Zusammenarbeit. Schreiben Sie mir, und ich antworte, wie meine Erfahrung dazu passt.",
+    title: "Haben Sie ein Projekt im Kopf?",
+    body: "Eine neue Website, ein Redesign, eine Funktion oder eine kleine Automatisierung. Beschreiben Sie es in ein paar Zeilen, und ich antworte mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs.",
   },
 };
 
 const th: AboutContent = {
   meta: {
     title: "เกี่ยวกับ",
-    description: "ชัยพล — IT Quereinsteiger ในเยอรมนี มีประสบการณ์จริงในการสร้างโปรเจกต์เว็บ แอป และระบบอัตโนมัติด้วย Workflow ที่มี AI ช่วย ตรงไปตรงมา เน้นการทดสอบ และเรียนรู้เร็ว",
+    description: "ชัยพล นักพัฒนาเว็บอิสระในเยอรมนี เปลี่ยนสายงานมาสู่ซอฟต์แวร์ รับทำและดูแลเว็บไซต์กับระบบอัตโนมัติขนาดเล็ก มีการทดสอบและเอกสารครบ ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน",
   },
   hero: {
     eyebrow: "เกี่ยวกับ",
     greeting: "สวัสดี นี่คือ {name}",
-    title: "IT Quereinsteiger นักสร้างดิจิทัล และเรียนรู้อยู่เสมอ",
-    lede: "กำลังเปลี่ยนสายเข้าสู่งาน IT และสร้างโปรเจกต์ดิจิทัลจริงไปพร้อมกัน ทั้งเว็บไซต์ ต้นแบบแอป Android ระบบอัตโนมัติ และการทดลองกับ AI จุดแข็งคือการเปลี่ยนไอเดียให้เป็นต้นแบบที่ใช้งานได้: กำหนดความต้องการให้ชัดเจน ใช้เครื่องมือ AI อย่างมีประสิทธิภาพ ทดสอบผลลัพธ์ และปรับปรุงวนซ้ำ",
+    title: "นักพัฒนาอิสระ เปลี่ยนสายงานมา และทำงานละเอียดเป็นนิสัย",
+    lede: "เปลี่ยนสายงานมาสู่การพัฒนาซอฟต์แวร์ และเรียนรู้จากการทำโปรเจกต์จริง ทั้งเว็บไซต์ที่เปิดใช้งานจริงของสมาคมในเยอรมนี เว็บไซต์นี้ ต้นแบบแอป Android ระบบอัตโนมัติ และการทดลองกับ AI จุดแข็งคือการเปลี่ยนไอเดียคร่าว ๆ ให้เป็นสิ่งที่ใช้งานได้ ด้วยการกำหนดความต้องการให้ชัด ใช้เครื่องมือ AI อย่างรอบคอบ ทดสอบจริง และปรับปรุงเป็นรอบสั้น ๆ",
   },
   facts: {
     title: "ข้อมูลโดยย่อ",
@@ -181,7 +181,7 @@ const th: AboutContent = {
     focus: "งานหลัก",
     focusValue: "พัฒนาเว็บ ระบบอัตโนมัติ และงานดิจิทัลที่ใช้ AI",
     languages: "ภาษาของเว็บไซต์",
-    availability: "กำลังมองหา",
+    availability: "สถานะรับงาน",
     education: "การศึกษา",
     contact: "ติดต่อ",
     code: "โค้ด",
@@ -230,7 +230,7 @@ const th: AboutContent = {
     ],
   },
   working: {
-    eyebrow: "ในทีม",
+    eyebrow: "การทำงานร่วมกัน",
     title: "สิ่งที่คาดหวังได้",
     items: [
       { title: "สื่อสารชัดเจน", body: "ถามเมื่ออะไรไม่ชัด จดสิ่งที่ตกลงกันไว้เป็นลายลักษณ์อักษร และทำให้เห็นความคืบหน้าเสมอ" },
@@ -240,8 +240,8 @@ const th: AboutContent = {
     ],
   },
   closing: {
-    title: "เปิดรับโอกาสทำงานในสาย IT, Web และงานดิจิทัลที่ใช้ AI",
-    body: "ตำแหน่ง Junior งาน Quereinsteiger ฝึกงาน หรืองานร่วมมือ เขียนมาได้เลย แล้วจะตอบกลับว่าประสบการณ์เข้ากันได้อย่างไร",
+    title: "มีโปรเจกต์ในใจอยู่ไหม",
+    body: "เว็บไซต์ใหม่ ปรับปรุงเว็บเดิม ฟีเจอร์ใหม่ หรือระบบอัตโนมัติขนาดเล็ก เล่ามาสั้น ๆ ไม่กี่บรรทัด แล้วจะตอบกลับพร้อมคำถามหรือโครงร่างขอบเขตงานเบื้องต้น",
   },
 };
 

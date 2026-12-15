@@ -11,6 +11,9 @@ interface Input {
   description: string;
 }
 
+/** Shared social preview image (public/og.png, 1200×630). Resolved against metadataBase. */
+const socialImage = { url: "/og.png", width: 1200, height: 630, alt: `${profile.name} — ${profile.headline}` };
+
 /** Builds title, canonical, hreflang alternates and social cards for one page. */
 export function buildMetadata({ locale, slug, title, description }: Input): Metadata {
   const url = localizedPath(locale, slug);
@@ -29,10 +32,11 @@ export function buildMetadata({ locale, slug, title, description }: Input): Meta
       url,
       title,
       description,
-      siteName: `${profile.name} — Portfolio`,
+      siteName: `${profile.name} — ${profile.headline}`,
+      images: [socialImage],
       locale: localeMeta[locale].og,
       alternateLocale: locales.filter((l) => l !== locale).map((l) => localeMeta[l].og),
     },
-    twitter: { card: "summary_large_image", title, description },
+    twitter: { card: "summary_large_image", title, description, images: [socialImage] },
   };
 }

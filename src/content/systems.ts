@@ -119,7 +119,7 @@ const en = {
   cta: {
     title: "Impressed by the engineering behind this site?",
     body: "The same care goes into every project: forms that really deliver, APIs, databases, email and deployment — built, tested and documented.",
-    label: "Contact me",
+    label: "Start a project",
   },
 };
 
@@ -196,7 +196,7 @@ const de: SystemsContent = {
   },
   health: {
     eyebrow: "Live-Endpunkt",
-    title: "/api/health, direkt aus deinem Browser.",
+    title: "/api/health, direkt aus Ihrem Browser.",
     body: "Ein Route Handler liefert sichere, nicht geheime Laufzeitinformationen – auch, welche Kontaktkanäle konfiguriert sind. Die Anfrage ist echt.",
     loading: "Endpunkt wird abgefragt…",
     error: "Der Endpunkt ist nicht erreichbar.",
@@ -241,7 +241,7 @@ const de: SystemsContent = {
   cta: {
     title: "Beeindruckt von der Technik hinter dieser Website?",
     body: "Dieselbe Sorgfalt steckt in jedem Projekt: Formulare, die wirklich zustellen, APIs, Datenbanken, E-Mail und Deployment – gebaut, getestet und dokumentiert.",
-    label: "Kontakt aufnehmen",
+    label: "Projekt anfragen",
   },
 };
 
@@ -361,7 +361,7 @@ const th: SystemsContent = {
   cta: {
     title: "ประทับใจงานวิศวกรรมเบื้องหลังเว็บไซต์นี้ไหม",
     body: "ความใส่ใจแบบเดียวกันอยู่ในทุกโปรเจกต์: ฟอร์มที่ส่งข้อความได้จริง API ฐานข้อมูล อีเมล และการ Deploy ทั้งหมดสร้าง ทดสอบ และมีเอกสารครบ",
-    label: "ติดต่อ",
+    label: "เริ่มโปรเจกต์",
   },
 };
 

@@ -100,8 +100,8 @@ const en = {
     } satisfies Record<ChainId, { title: string; outcome: string }>,
   },
   cta: {
-    title: "Looking for someone with these skills?",
-    label: "Contact me",
+    title: "Need these skills on your project?",
+    label: "Start a project",
   },
 };
 
@@ -117,7 +117,7 @@ const de: CapabilitiesContent = {
     eyebrow: "Fähigkeitsnetzwerk",
     title: "Nicht, wie gut ich React kann.",
     titleAccent: "Was ich miteinander verbinden kann.",
-    lede: "Webentwicklung, Python, Cloud- und lokale KI sind keine getrennten Listen. Sie sind Teile eines Systems. Wähle einen Knoten, um zu sehen, womit er verbunden ist und was er möglich macht.",
+    lede: "Webentwicklung, Python, Cloud- und lokale KI sind keine getrennten Listen. Sie sind Teile eines Systems. Wählen Sie einen Knoten, um zu sehen, womit er verbunden ist und was er möglich macht.",
     legendTitle: "Auf dem Board",
     nodes: "Knoten",
     links: "Verbindungen",
@@ -224,7 +224,7 @@ const de: CapabilitiesContent = {
     builds: "Was das möglich macht",
     connections: "{n} Verbindungen",
     status: "{label} ausgewählt, {n} Verbindungen hervorgehoben.",
-    hint: "Wähle einen Knoten. Mit Tab wechselst du zwischen Knoten.",
+    hint: "Wählen Sie einen Knoten. Mit Tab wechseln Sie zwischen Knoten.",
     jump: "Direkt zu",
     concept: "Architekturkonzept",
     reset: "Zurück zu Python",
@@ -253,7 +253,7 @@ const de: CapabilitiesContent = {
   },
   cta: {
     title: "Suchen Sie jemanden mit diesen Fähigkeiten?",
-    label: "Kontakt aufnehmen",
+    label: "Projekt anfragen",
   },
 };
 
@@ -392,7 +392,7 @@ const th: CapabilitiesContent = {
   },
   cta: {
     title: "กำลังหาคนที่มีทักษะแบบนี้อยู่ไหม",
-    label: "ติดต่อ",
+    label: "เริ่มโปรเจกต์",
   },
 };
 

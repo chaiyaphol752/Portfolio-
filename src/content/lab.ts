@@ -175,7 +175,7 @@ const en = {
       { title: "No dependencies", body: "No HTTP, JSON or color libraries. Less code shipped, and every rule is readable." },
     ],
   },
-  cta: { label: "Contact me" },
+  cta: { label: "Start a project" },
 };
 
 export type LabContent = typeof en;
@@ -192,7 +192,7 @@ const de: LabContent = {
   },
   shell: {
     path: "labor",
-    status: "Läuft lokal in deinem Browser",
+    status: "Läuft lokal in Ihrem Browser",
     keys: "← → Tool wechseln",
     tool: "Tool",
     of: "von",
@@ -331,7 +331,7 @@ const de: LabContent = {
     copied: "Kopiert",
     send: "Request senden",
     sending: "Wird gesendet …",
-    sendNote: "Requests gehen direkt aus deinem Browser. Andere Websites müssen CORS erlauben.",
+    sendNote: "Requests gehen direkt aus Ihrem Browser. Andere Websites müssen CORS erlauben.",
     response: "Antwort",
     status: "Status",
     time: "Zeit",
@@ -351,7 +351,7 @@ const de: LabContent = {
       { title: "Keine Abhängigkeiten", body: "Keine HTTP-, JSON- oder Farbbibliotheken. Weniger ausgelieferter Code, jede Regel bleibt lesbar." },
     ],
   },
-  cta: { label: "Kontakt aufnehmen" },
+  cta: { label: "Projekt anfragen" },
 };
 
 const th: LabContent = {
@@ -525,7 +525,7 @@ const th: LabContent = {
       { title: "ไม่พึ่งไลบรารีเสริม", body: "ไม่ใช้ไลบรารี HTTP, JSON หรือสี โค้ดที่ส่งถึงผู้ใช้จึงน้อยลง และทุกกฎอ่านเข้าใจได้" },
     ],
   },
-  cta: { label: "ติดต่อ" },
+  cta: { label: "เริ่มโปรเจกต์" },
 };
 
 export const labContent: Localized<LabContent> = { en, de, th };

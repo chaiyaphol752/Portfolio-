@@ -35,7 +35,7 @@ export function Ecosystem({ copy }: { copy: Copy }) {
 
       <article className="grid gap-8 bg-ink px-6 py-10 text-paper sm:px-10 lg:grid-cols-12 lg:py-14">
         <div className="lg:col-span-4">
-          <p className="mono text-[0.72rem] uppercase tracking-[0.12em] text-accent">{python.tag}</p>
+          <p className="mono text-[0.72rem] uppercase tracking-[0.12em] text-night-mute">{python.tag}</p>
           <h3 className="display-serif mt-4 text-[clamp(1.875rem,3vw,2.5rem)] leading-none">{python.name}</h3>
           <p className="mt-5 max-w-[34ch] text-paper/75">{python.summary}</p>
         </div>

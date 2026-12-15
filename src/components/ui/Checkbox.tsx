@@ -19,12 +19,12 @@ export function Checkbox({ box = "md", dark, className, ...input }: Props) {
       <span
         aria-hidden
         className={clsx(
-          "pointer-events-none flex items-center justify-center rounded-[3px] border transition-colors",
+          "pointer-events-none flex items-center justify-center rounded-[3px] border-[1.5px] bg-sheet transition-colors",
           box === "md" ? "size-5" : "size-4",
           dark ? "border-night-ink" : "border-ink",
-          "peer-checked:border-accent-ink peer-checked:bg-accent-ink peer-checked:text-white",
-          "peer-aria-[invalid=true]:border-accent-ink",
-          "peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink",
+          "peer-checked:border-accent peer-checked:bg-accent peer-checked:text-paper",
+          "peer-aria-[invalid=true]:border-err",
+          "peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent",
           "[&>svg]:opacity-0 peer-checked:[&>svg]:opacity-100",
         )}
       >

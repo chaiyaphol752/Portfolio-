@@ -438,9 +438,9 @@ const en: CaseStudiesContent = {
     },
   ],
   cta: {
-    label: "Contact me",
+    label: "Start a project",
     title: "Like how this is reasoned?",
-    body: "I'm open to junior IT roles and Quereinsteiger positions in web development, automation and AI-assisted digital work. Describe the role and I'll reply with how my experience fits.",
+    body: "Your project gets the same treatment: the problem written down first, the trade-offs explained, then the build. Describe it and I will reply with a first outline.",
   },
 };
 
@@ -460,7 +460,7 @@ const de: CaseStudiesContent = {
     documents: "Dokumente",
     kind: { demo: "Technische Demonstration", concept: "Konzeptprojekt" },
     kindNote: {
-      demo: "Echte, laufende Software – die Website, die du gerade liest.",
+      demo: "Echte, laufende Software – die Website, die Sie gerade lesen.",
       concept: "Eine Entwurfsübung. Kein echter Auftrag, nichts wurde ausgeliefert.",
     },
     service: "Leistung",
@@ -491,7 +491,7 @@ const de: CaseStudiesContent = {
       title: "Dieses Portfolio: eine mehrsprachige Website mit echtem Backend",
       tagline: "Zehn Seiten in drei Sprachen, eine Kontaktstrecke, die echte E-Mails verschickt, und ein Schaltplan, den Python erzeugt – deployt auf Vercel.",
       facts: [
-        { label: "Status", value: "Live – du liest sie gerade" },
+        { label: "Status", value: "Live – Sie lesen sie gerade" },
         { label: "Umfang", value: "Design, Frontend, Backend, Texte in EN/DE/TH, Deployment" },
       ],
       stack: ["Next.js", "TypeScript", "Tailwind CSS", "Zod", "Resend", "Python", "Vitest", "Playwright", "Vercel"],
@@ -811,9 +811,9 @@ const de: CaseStudiesContent = {
     },
   ],
   cta: {
-    label: "Kontakt aufnehmen",
+    label: "Projekt anfragen",
     title: "Gefällt Ihnen, wie hier gedacht wird?",
-    body: "Ich bin offen für Junior-IT-Stellen und Quereinsteiger-Positionen in Webentwicklung, Automatisierung und KI-gestützter digitaler Arbeit. Beschreiben Sie die Stelle, und ich antworte, wie meine Erfahrung dazu passt.",
+    body: "Ihr Projekt wird genauso behandelt: zuerst das Problem aufgeschrieben, die Abwägungen erklärt, dann gebaut. Beschreiben Sie es, und ich antworte mit einem ersten Entwurf.",
   },
 };
 
@@ -1184,9 +1184,9 @@ const th: CaseStudiesContent = {
     },
   ],
   cta: {
-    label: "ติดต่อ",
+    label: "เริ่มโปรเจกต์",
     title: "ชอบวิธีคิดแบบนี้ไหม",
-    body: "เปิดรับตำแหน่ง IT ระดับ Junior และงาน Quereinsteiger สายพัฒนาเว็บ ระบบอัตโนมัติ หรืองานดิจิทัลที่ใช้ AI เล่าเรื่องตำแหน่งงานมาได้เลย แล้วจะตอบกลับว่าประสบการณ์เข้ากันได้อย่างไร",
+    body: "โปรเจกต์ของคุณจะได้รับการดูแลแบบเดียวกัน เขียนปัญหาให้ชัดก่อน อธิบายข้อแลกเปลี่ยน แล้วจึงลงมือทำ เล่ารายละเอียดมา แล้วจะตอบกลับพร้อมโครงร่างเบื้องต้น",
   },
 };
 

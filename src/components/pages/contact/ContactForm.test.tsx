@@ -23,8 +23,8 @@ const renderForm = (locale: "en" | "de" = "en") => render(<ContactForm t={contac
 function fillValid() {
   fireEvent.change(field("name"), { target: { value: "Ada Lovelace" } });
   fireEvent.change(field("email"), { target: { value: "ada@example.com" } });
-  fireEvent.change(field("enquiryType"), { target: { value: "job-opportunity" } });
-  fireEvent.change(field("message"), { target: { value: "I would like to talk about a junior web development role in your team." } });
+  fireEvent.change(field("enquiryType"), { target: { value: "redesign" } });
+  fireEvent.change(field("message"), { target: { value: "Our current site is slow on phones and we would like a redesign before spring." } });
   fireEvent.click(field("consent"));
 }
 
@@ -42,13 +42,13 @@ describe("ContactForm", () => {
   it("offers every enquiry type from the schema", () => {
     renderForm();
     const values = Array.from(field("enquiryType").querySelectorAll("option")).map((o) => o.getAttribute("value"));
-    expect(values).toEqual(["", "job-opportunity", "internship", "collaboration", "feedback", "other"]);
+    expect(values).toEqual(["", "website", "redesign", "feature", "automation", "other"]);
   });
 
   it("preselects the enquiry type from ?type=", () => {
-    window.history.replaceState(null, "", "/en/contact?type=job-opportunity");
+    window.history.replaceState(null, "", "/en/contact?type=automation");
     renderForm();
-    expect(field("enquiryType").value).toBe("job-opportunity");
+    expect(field("enquiryType").value).toBe("automation");
   });
 
   it("ignores unknown ?type= values", () => {
@@ -74,7 +74,7 @@ describe("ContactForm", () => {
     expect(screen.queryByText(t.success.acknowledged)).toBeNull();
     const formData = submitContact.mock.calls[0]?.[1] as FormData;
     expect(formData.get("email")).toBe("ada@example.com");
-    expect(formData.get("enquiryType")).toBe("job-opportunity");
+    expect(formData.get("enquiryType")).toBe("redesign");
     expect(formData.get("consent")).toBe("on");
     expect(formData.get("language")).toBe("en");
   });

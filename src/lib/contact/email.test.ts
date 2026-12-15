@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const send = vi.fn();
 vi.mock("resend", () => ({ Resend: class { emails = { send }; } }));
 
-const { buildAcknowledgement, buildOwnerNotification, emailConfig, escapeHtml } = await import("./email");
+const { acknowledgementEnabled, buildAcknowledgement, buildOwnerNotification, emailConfig, escapeHtml } = await import("./email");
 const { deliverContact, configuredChannels } = await import("./deliver");
 import type { ContactInput } from "./schema";
 import { profile } from "@/config/profile";
@@ -14,7 +14,7 @@ const input: ContactInput = {
   name: "Ada <script>alert(1)</script>",
   email: "ada@example.com",
   company: "Analytical & Co",
-  enquiryType: "job-opportunity",
+  enquiryType: "redesign",
   message: "We need a redesign.\n<b>bold</b> & more",
   language: "de",
   consent: "on",
@@ -32,6 +32,14 @@ describe("email config", () => {
     const c = emailConfig(env({ RESEND_API_KEY: "re_test", CONTACT_FROM_EMAIL: "Portfolio <contact@example.dev>", CONTACT_TO_EMAIL: "me@example.dev" }));
     expect(c).toMatchObject({ to: "me@example.dev", customSender: true });
   });
+  it("confirms to visitors only with a verified sender and no opt-out", () => {
+    const test = emailConfig(env({ RESEND_API_KEY: "re_test" }));
+    const verified = emailConfig(env({ RESEND_API_KEY: "re_test", CONTACT_FROM_EMAIL: "Chaiyaphol <hello@example.dev>" }));
+    expect(acknowledgementEnabled(null, env({}))).toBe(false);
+    expect(acknowledgementEnabled(test, env({}))).toBe(false);
+    expect(acknowledgementEnabled(verified, env({}))).toBe(true);
+    expect(acknowledgementEnabled(verified, env({ CONTACT_SEND_CONFIRMATION: "false" }))).toBe(false);
+  });
   it("lists configured channels without exposing values", () => {
     expect(configuredChannels(env({ RESEND_API_KEY: "x", CONTACT_WEBHOOK_URL: "y" }))).toEqual(["email", "webhook"]);
   });
@@ -43,15 +51,15 @@ describe("templates", () => {
     expect(html).not.toContain("<script>");
     expect(html).toContain("&lt;script&gt;");
     expect(html).toContain("&lt;b&gt;bold&lt;/b&gt; &amp; more");
-    expect(subject).toBe("New portfolio message — Ada <script>alert(1)</script> — Job opportunity");
-    expect(text).toContain("Enquiry type: Job opportunity");
+    expect(subject).toBe("New project enquiry — Ada <script>alert(1)</script> — Redesign of an existing site");
+    expect(text).toContain("Enquiry type: Redesign of an existing site");
     expect(text).toContain("Received: 2026-10-01 10:00 UTC");
   });
   it("keeps the subject on one line", () => {
     expect(buildOwnerNotification({ ...input, name: "A\r\nBcc: x@y.z" }).subject).not.toMatch(/[\r\n]/);
   });
   it("localizes the acknowledgement", () => {
-    expect(buildAcknowledgement(input).subject).toMatch(/Nachricht/);
+    expect(buildAcknowledgement(input).subject).toMatch(/Projektanfrage/);
     expect(buildAcknowledgement({ ...input, language: "th" }).text).not.toMatch(/ครับ|ค่ะ/);
   });
   it("escapes HTML entities", () => {

@@ -7,12 +7,13 @@ interface Props {
   variant?: "primary" | "ghost";
   children: React.ReactNode;
   className?: string;
+  /** Off by default: the label says what happens, an arrow adds nothing. */
   arrow?: boolean;
   onNight?: boolean;
 }
 
-/** Pill button rendered as a Next.js <Link>. */
-export function ButtonLink({ href, variant = "primary", children, className, arrow = true, onNight }: Props) {
+/** Button rendered as a Next.js <Link>. */
+export function ButtonLink({ href, variant = "primary", children, className, arrow = false, onNight }: Props) {
   return (
     <Link href={href} className={clsx("btn", variant === "primary" ? "btn-primary" : "btn-ghost", onNight && "btn-on-night", className)}>
       {children}

@@ -1,7 +1,7 @@
 "use client";
 
 import { startTransition, useActionState, useEffect, useRef, useState } from "react";
-import { CheckCircle2, LoaderCircle } from "lucide-react";
+import { LoaderCircle } from "lucide-react";
 import { submitContact, type ContactState } from "@/app/actions/contact";
 import { enquiryTypes, parseContact, type ContactErrorCode, type ContactFieldErrors } from "@/lib/contact/schema";
 import { locales, localeMeta, type Locale } from "@/i18n/config";
@@ -10,11 +10,12 @@ import type { ContactContent } from "@/content/contact";
 import type { CommonContent } from "@/content/common";
 import { Checkbox } from "@/components/ui/Checkbox";
 import { ContactActions } from "@/components/ui/ContactActions";
+import { Stamp } from "@/components/ui/Stamp";
 
 type FieldName = keyof ContactFieldErrors;
 
 const control =
-  "w-full border-0 border-b border-ink bg-transparent px-0 py-3 text-base text-ink placeholder:text-ink-3 focus:border-accent-ink focus:shadow-[0_1px_0_0_var(--color-accent-ink)] focus:outline-none focus-visible:outline-none focus-visible:ring-0 aria-[invalid=true]:border-accent-ink";
+  "mt-1.5 w-full rounded-md border border-ink-3 bg-sheet px-3 py-2.5 text-base text-ink placeholder:text-ink-3 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30 aria-[invalid=true]:border-err aria-[invalid=true]:ring-err/25";
 
 interface FieldProps {
   name: FieldName;
@@ -29,12 +30,12 @@ function Field({ name, label, optionalLabel, error, className, children }: Field
   const id = `contact-${name}`;
   return (
     <div className={className}>
-      <label htmlFor={id} className="eyebrow flex items-baseline justify-between gap-3">
+      <label htmlFor={id} className="label flex items-baseline justify-between gap-3">
         <span>{label}</span>
-        {optionalLabel && <span className="normal-case tracking-normal text-ink-3">{optionalLabel}</span>}
+        {optionalLabel && <span className="font-sans font-normal text-ink-3">{optionalLabel}</span>}
       </label>
       {children({ id, "aria-invalid": Boolean(error), "aria-describedby": error ? `${id}-error` : undefined })}
-      <p id={`${id}-error`} className="mt-1.5 min-h-5 text-sm text-accent-ink">
+      <p id={`${id}-error`} className="mt-1 min-h-6 text-sm text-err">
         {error}
       </p>
     </div>
@@ -47,7 +48,7 @@ interface Props {
   locale: Locale;
 }
 
-/** Reads ?type=job-opportunity etc. so contextual CTAs can preselect what the message is about. */
+/** Reads ?type=redesign etc. so the scope sheet and service links can preselect what is needed. */
 function typeFromUrl(): string | null {
   const value = new URLSearchParams(window.location.search).get("type");
   return value && (enquiryTypes as readonly string[]).includes(value) ? value : null;
@@ -109,10 +110,10 @@ export function ContactForm({ t, common, locale }: Props) {
 
   if (showSuccess) {
     return (
-      <div role="status" className="border border-ink bg-paper-2 p-8 sm:p-10">
-        <CheckCircle2 className="size-8 text-signal" aria-hidden />
-        <h3 ref={successRef} tabIndex={-1} className="h2 mt-5 focus:outline-none">{t.success.title}</h3>
-        <p className="body-copy mt-3">{t.success.body}</p>
+      <div role="status" className="sheet relative p-7 sm:p-9">
+        <Stamp className="absolute right-5 top-5 !text-[0.95rem]">{t.success.stamp}</Stamp>
+        <h3 ref={successRef} tabIndex={-1} className="h2 max-w-[16ch] pr-24 focus:outline-none">{t.success.title}</h3>
+        <p className="body-copy mt-4">{t.success.body}</p>
         {state.status === "success" && state.acknowledged && <p className="body-copy mt-2">{t.success.acknowledged}</p>}
         <button type="button" onClick={() => setAcknowledged(state)} className="btn btn-ghost mt-8">{t.success.again}</button>
       </div>
@@ -131,7 +132,7 @@ export function ContactForm({ t, common, locale }: Props) {
             : "";
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} onInput={markEdited} onChange={markEdited} noValidate aria-busy={pending} className="grid gap-x-8 sm:grid-cols-2">
+    <form ref={formRef} onSubmit={onSubmit} onInput={markEdited} onChange={markEdited} noValidate aria-busy={pending} className="grid gap-x-6 sm:grid-cols-2">
       {/* Honeypot: hidden from people and assistive tech, bots fill it. */}
       <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
         <label>
@@ -173,7 +174,7 @@ export function ContactForm({ t, common, locale }: Props) {
       </Field>
 
       <div className="sm:col-span-2">
-        <label className="flex cursor-pointer items-start gap-1 text-sm text-ink-2">
+        <label className="flex cursor-pointer items-start gap-1 font-sans text-[0.94rem] text-ink-2">
           <Checkbox
             id="contact-consent"
             name="consent"
@@ -184,7 +185,7 @@ export function ContactForm({ t, common, locale }: Props) {
           />
           <span>{t.labels.consent}</span>
         </label>
-        <p id="contact-consent-error" className="mt-1.5 min-h-5 text-sm text-accent-ink">{message("consent")}</p>
+        <p id="contact-consent-error" className="mt-1 min-h-6 text-sm text-err">{message("consent")}</p>
       </div>
 
       <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-4 sm:col-span-2">
@@ -192,7 +193,7 @@ export function ContactForm({ t, common, locale }: Props) {
           {pending && <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" aria-hidden />}
           {pending ? t.sending : t.submit}
         </button>
-        <div role="alert" ref={alertRef} tabIndex={-1} className="min-h-6 text-sm text-accent-ink focus:outline-none">
+        <div role="alert" ref={alertRef} tabIndex={-1} className="min-h-6 text-sm text-err focus:outline-none">
           {banner}
         </div>
       </div>
