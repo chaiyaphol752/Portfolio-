@@ -53,6 +53,14 @@ export function isDuplicate(fingerprint: string, { windowMs = 30 * 60_000, now =
   return false;
 }
 
+/**
+ * Forgets a fingerprint so the same message can be sent again. Called when delivery failed:
+ * otherwise a retry would be reported as sent although nothing ever reached the inbox.
+ */
+export function forgetDuplicate(fingerprint: string): void {
+  recent.delete(fingerprint);
+}
+
 /** Client IP as reported by Vercel's edge (not spoofable by the client), with generic fallbacks. */
 export function clientIp(get: (name: string) => string | null): string {
   return (
