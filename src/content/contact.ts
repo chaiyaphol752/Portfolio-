@@ -26,7 +26,7 @@ const en = {
   },
   platform: {
     title: "Prefer Upwork or Fastwork?",
-    body: "Say so in your message and we set the contract up there. The platform holds your payment until you approve the work.",
+    body: "Say so in your message and we set the contract up there. The platform holds your payment, and you review the work before it is released.",
     profile: "Open my {platform} profile",
   },
   privacy: "Your details are only used to answer this enquiry. They are not used for advertising or added to any mailing list.",
@@ -117,7 +117,7 @@ const de: ContactContent = {
   },
   platform: {
     title: "Lieber über Upwork oder Fastwork?",
-    body: "Schreiben Sie es in Ihre Nachricht, dann legen wir den Vertrag dort an. Die Plattform hält Ihre Zahlung, bis Sie die Arbeit abnehmen.",
+    body: "Schreiben Sie es in Ihre Nachricht, dann legen wir den Vertrag dort an. Die Plattform hält Ihre Zahlung, und Sie prüfen die Arbeit, bevor sie freigegeben wird.",
     profile: "Mein {platform}-Profil öffnen",
   },
   privacy: "Ihre Angaben werden nur zur Beantwortung dieser Anfrage genutzt. Sie werden nicht für Werbung genutzt und landen in keinem Verteiler.",
@@ -206,7 +206,7 @@ const th: ContactContent = {
   },
   platform: {
     title: "สะดวกผ่าน Fastwork หรือ Upwork มากกว่าไหม",
-    body: "แจ้งในข้อความได้เลย แล้วทำสัญญากันบนแพลตฟอร์ม แพลตฟอร์มจะถือเงินไว้จนกว่าคุณจะตรวจรับงาน",
+    body: "แจ้งในข้อความได้เลย แล้วทำสัญญากันบนแพลตฟอร์ม แพลตฟอร์มจะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
     profile: "เปิดโปรไฟล์ {platform}",
   },
   privacy: "ข้อมูลที่กรอกใช้เพื่อตอบกลับคำขอนี้เท่านั้น ไม่ใช้เพื่อโฆษณาและไม่เพิ่มเข้ารายชื่อส่งอีเมลใด ๆ",

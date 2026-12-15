@@ -103,7 +103,7 @@ const en = {
       { title: "Launch and handover", you: "You approve the result" },
     ],
     check: ["A link you can open on your phone at every milestone", "The source code in your own account", "Test results before launch"],
-    payment: "Per approved milestone. On Upwork or Fastwork the platform holds the payment until you approve.",
+    payment: "Per approved milestone. On Upwork or Fastwork the platform holds the payment, and you review the work before it is released.",
     cta: "Ask for this scope",
     note: "A sample. Your real scope names your pages, features, dates and price.",
   },
@@ -220,11 +220,11 @@ const en = {
       { title: "You approve, then it goes live", body: "Tested on real screen sizes first. Launch happens when you say so." },
       { title: "Handover", body: "The code in your own account, a short guide, and the fixes we agreed on." },
     ],
-    payment: "Payment follows the milestones. If we work through Upwork or Fastwork, the platform holds the money until you approve the work.",
+    payment: "Payment follows the milestones. If we work through Upwork or Fastwork, the platform holds the money, and you review the work before it is released.",
   },
   platforms: {
     title: "Hire me directly, or through a platform",
-    body: "If you prefer a platform between us, that suits me. Your payment sits with the platform and is released when you approve the work.",
+    body: "If you prefer a platform between us, that suits me. Your payment sits with the platform, and you review the work before it is released.",
     noProfile: "Tell me in your first message which platform you use.",
     items: {
       upwork: {
@@ -234,7 +234,7 @@ const en = {
       },
       fastwork: {
         audience: "For clients in Thailand, in Thai",
-        points: ["Packages with a clear price", "Payment released after you accept the work", "Fastwork keeps the paperwork and offers support"],
+        points: ["Packages with a clear price", "Payment held until you have reviewed the work", "Fastwork keeps the paperwork and offers support"],
         cta: "Open my Fastwork profile",
       },
       direct: {
@@ -265,7 +265,7 @@ const en = {
     items: [
       { topic: "", q: "What will it cost?", a: "It depends on the scope, so there is no price list here. Describe the job and you get a written quote. You pay what the quote says; anything extra is quoted before I start it." },
       { topic: "", q: "How long will it take?", a: "The quote gives a date for each milestone. If something puts a date at risk, you hear about it from me early, not on the deadline." },
-      { topic: "platforms", q: "Can we work through Upwork or Fastwork?", a: "Yes. On both, the platform holds your payment until you approve the work. Tell me which one you use and we set the contract up there." },
+      { topic: "platforms", q: "Can we work through Upwork or Fastwork?", a: "Yes. On both, the platform holds your payment, and you review the work before it is released. Tell me which one you use and we set the contract up there." },
       { topic: "", q: "Who owns the code and the design?", a: "You do. The code lives in your own account, not mine, and you get everything needed to run it without me." },
       { topic: "", q: "Do you use AI to write code?", a: "Yes, and I'm open about it. AI tools help me draft and test faster. I read, test and take responsibility for every line that ships." },
       { topic: "", q: "Which languages can we work in?", a: "English, German or Thai, for messages, calls and the website itself." },
@@ -285,12 +285,12 @@ const en = {
     lede: "I'm Chaiyaphol, Chap for short. I build and look after websites and small automations for businesses and associations, in English, German and Thai. You approve each milestone on a preview link, the code ends up in your own account, and every claim on this page links to something you can check.",
     continue: "Continue on {platform}",
     closingTitle: "Like what you see? Continue on {platform}.",
-    closingBody: "Send me a message or an invitation there. Scope, milestones and payment all stay inside {platform}, and your payment is released only when you approve the work.",
+    closingBody: "Send me a message or an invitation there. Scope, milestones and payment all stay inside {platform}, and you review each milestone before your payment is released.",
     profile: "Open my {platform} profile",
     back: "Go back to {platform} and message me from my profile or your job post.",
     footer: "This page has no contact details on purpose. Before a contract starts, everything is discussed on {platform}.",
-    payment: "Payment follows the milestones and is held by {platform} until you approve the work.",
-    sheetPayment: "Per approved milestone. {platform} holds the payment until you approve.",
+    payment: "Payment follows the milestones. {platform} holds it, and you review the work before it is released.",
+    sheetPayment: "Per approved milestone. {platform} holds the payment, and you review the work before it is released.",
   },
 };
 
@@ -390,7 +390,7 @@ const de: HomeContent = {
       { title: "Start und Übergabe", you: "Sie nehmen ab" },
     ],
     check: ["Zu jedem Meilenstein ein Link, den Sie auf dem Handy öffnen können", "Der Quellcode in Ihrem eigenen Konto", "Testergebnisse vor dem Start"],
-    payment: "Je abgenommenem Meilenstein. Über Upwork oder Fastwork hält die Plattform die Zahlung, bis Sie abnehmen.",
+    payment: "Je abgenommenem Meilenstein. Über Upwork oder Fastwork hält die Plattform die Zahlung, und Sie prüfen die Arbeit, bevor sie freigegeben wird.",
     cta: "Diesen Umfang anfragen",
     note: "Ein Muster. Ihr tatsächlicher Leistungsumfang nennt Ihre Seiten, Funktionen, Termine und den Preis.",
   },
@@ -507,11 +507,11 @@ const de: HomeContent = {
       { title: "Sie nehmen ab, dann geht es live", body: "Vorher auf echten Bildschirmgrößen getestet. Der Start erfolgt, wenn Sie es sagen." },
       { title: "Übergabe", body: "Der Code in Ihrem eigenen Konto, eine kurze Anleitung und die vereinbarten Korrekturen." },
     ],
-    payment: "Die Zahlung folgt den Meilensteinen. Arbeiten wir über Upwork oder Fastwork, hält die Plattform das Geld, bis Sie die Arbeit abnehmen.",
+    payment: "Die Zahlung folgt den Meilensteinen. Arbeiten wir über Upwork oder Fastwork, hält die Plattform das Geld, und Sie prüfen die Arbeit, bevor es freigegeben wird.",
   },
   platforms: {
     title: "Direkt beauftragen oder über eine Plattform",
-    body: "Wenn Sie lieber eine Plattform dazwischen haben, ist mir das recht. Ihre Zahlung liegt bei der Plattform und wird freigegeben, wenn Sie die Arbeit abnehmen.",
+    body: "Wenn Sie lieber eine Plattform dazwischen haben, ist mir das recht. Ihre Zahlung liegt bei der Plattform, und Sie prüfen die Arbeit, bevor sie freigegeben wird.",
     noProfile: "Schreiben Sie mir in Ihrer ersten Nachricht, welche Plattform Sie nutzen.",
     items: {
       upwork: {
@@ -521,7 +521,7 @@ const de: HomeContent = {
       },
       fastwork: {
         audience: "Für Auftraggeber in Thailand, auf Thai",
-        points: ["Pakete mit klarem Preis", "Auszahlung erst nach Ihrer Abnahme", "Fastwork führt die Unterlagen und bietet Support"],
+        points: ["Pakete mit klarem Preis", "Zahlung liegt bei Fastwork, bis Sie die Arbeit geprüft haben", "Fastwork führt die Unterlagen und bietet Support"],
         cta: "Mein Fastwork-Profil öffnen",
       },
       direct: {
@@ -551,7 +551,7 @@ const de: HomeContent = {
     items: [
       { topic: "", q: "Was kostet das?", a: "Das hängt vom Umfang ab, deshalb gibt es hier keine Preisliste. Beschreiben Sie die Aufgabe, und Sie bekommen ein schriftliches Angebot. Sie zahlen, was im Angebot steht; alles Weitere wird angeboten, bevor ich damit beginne." },
       { topic: "", q: "Wie lange dauert es?", a: "Das Angebot nennt für jeden Meilenstein einen Termin. Gerät ein Termin in Gefahr, erfahren Sie es früh von mir, nicht erst am Stichtag." },
-      { topic: "platforms", q: "Können wir über Upwork oder Fastwork arbeiten?", a: "Ja. Auf beiden hält die Plattform Ihre Zahlung, bis Sie die Arbeit abnehmen. Sagen Sie mir, welche Sie nutzen, und wir legen den Vertrag dort an." },
+      { topic: "platforms", q: "Können wir über Upwork oder Fastwork arbeiten?", a: "Ja. Auf beiden hält die Plattform Ihre Zahlung, und Sie prüfen die Arbeit, bevor sie freigegeben wird. Sagen Sie mir, welche Sie nutzen, und wir legen den Vertrag dort an." },
       { topic: "", q: "Wem gehören Code und Design?", a: "Ihnen. Der Code liegt in Ihrem eigenen Konto, nicht in meinem, und Sie bekommen alles, was Sie brauchen, um ihn ohne mich zu betreiben." },
       { topic: "", q: "Nutzen Sie KI beim Programmieren?", a: "Ja, und ich gehe offen damit um. KI-Werkzeuge helfen mir, schneller zu entwerfen und zu testen. Ich lese, teste und verantworte jede Zeile, die live geht." },
       { topic: "", q: "In welchen Sprachen können wir arbeiten?", a: "Deutsch, Englisch oder Thai, für Nachrichten, Gespräche und die Website selbst." },
@@ -570,12 +570,12 @@ const de: HomeContent = {
     lede: "Ich bin Chaiyaphol, kurz Chap. Ich baue und betreue Websites und kleine Automatisierungen für Unternehmen und Vereine – auf Deutsch, Englisch und Thai. Sie nehmen jeden Meilenstein über einen Vorschau-Link ab, der Code liegt am Ende in Ihrem eigenen Konto, und jede Aussage auf dieser Seite führt zu etwas, das Sie selbst prüfen können.",
     continue: "Weiter auf {platform}",
     closingTitle: "Passt das? Dann weiter auf {platform}.",
-    closingBody: "Schreiben Sie mir dort eine Nachricht oder schicken Sie eine Einladung. Leistungsumfang, Meilensteine und Zahlung bleiben auf {platform}, und Ihre Zahlung wird erst freigegeben, wenn Sie die Arbeit abnehmen.",
+    closingBody: "Schreiben Sie mir dort eine Nachricht oder schicken Sie eine Einladung. Leistungsumfang, Meilensteine und Zahlung bleiben auf {platform}, und Sie prüfen jeden Meilenstein, bevor Ihre Zahlung freigegeben wird.",
     profile: "Mein {platform}-Profil öffnen",
     back: "Gehen Sie zurück zu {platform} und schreiben Sie mir über mein Profil oder Ihre Ausschreibung.",
     footer: "Diese Seite enthält bewusst keine Kontaktdaten. Vor Vertragsbeginn wird alles auf {platform} besprochen.",
-    payment: "Die Zahlung folgt den Meilensteinen und liegt bei {platform}, bis Sie die Arbeit abnehmen.",
-    sheetPayment: "Je abgenommenem Meilenstein. {platform} hält die Zahlung, bis Sie abnehmen.",
+    payment: "Die Zahlung folgt den Meilensteinen. {platform} hält sie, und Sie prüfen die Arbeit, bevor sie freigegeben wird.",
+    sheetPayment: "Je abgenommenem Meilenstein. {platform} hält die Zahlung, und Sie prüfen die Arbeit, bevor sie freigegeben wird.",
   },
 };
 
@@ -673,7 +673,7 @@ const th: HomeContent = {
       { title: "เปิดใช้งานและส่งมอบ", you: "คุณตรวจรับ" },
     ],
     check: ["ลิงก์ที่เปิดดูบนมือถือได้ทุกงวดงาน", "ซอร์สโค้ดในบัญชีของคุณเอง", "ผลการทดสอบก่อนเปิดใช้งาน"],
-    payment: "จ่ายตามงวดงานที่ตรวจรับแล้ว หากจ้างผ่าน Fastwork หรือ Upwork แพลตฟอร์มจะถือเงินไว้จนกว่าคุณจะตรวจรับงาน",
+    payment: "จ่ายตามงวดงานที่ตรวจรับแล้ว หากจ้างผ่าน Fastwork หรือ Upwork แพลตฟอร์มจะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
     cta: "สอบถามงานแบบนี้",
     note: "เอกสารนี้เป็นตัวอย่าง ขอบเขตงานจริงจะระบุหน้า ฟีเจอร์ กำหนดส่ง และราคาของงานคุณ",
   },
@@ -790,11 +790,11 @@ const th: HomeContent = {
       { title: "คุณตรวจรับ แล้วจึงเปิดใช้งาน", body: "ทดสอบบนหน้าจอขนาดจริงก่อน และเปิดใช้งานเมื่อคุณพร้อม" },
       { title: "ส่งมอบ", body: "โค้ดอยู่ในบัญชีของคุณ มีคู่มือฉบับย่อ และแก้ไขตามที่ตกลงกันไว้" },
     ],
-    payment: "ชำระเงินตามงวดงาน หากจ้างผ่าน Fastwork หรือ Upwork แพลตฟอร์มจะถือเงินไว้จนกว่าคุณจะตรวจรับงาน",
+    payment: "ชำระเงินตามงวดงาน หากจ้างผ่าน Fastwork หรือ Upwork แพลตฟอร์มจะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
   },
   platforms: {
     title: "จ้างตรง หรือจ้างผ่านแพลตฟอร์มก็ได้",
-    body: "หากสบายใจที่จะมีแพลตฟอร์มเป็นตัวกลาง ก็ยินดี เงินของคุณจะอยู่กับแพลตฟอร์ม และปล่อยให้เมื่อคุณตรวจรับงานแล้ว",
+    body: "หากสบายใจที่จะมีแพลตฟอร์มเป็นตัวกลาง ก็ยินดี เงินของคุณจะอยู่กับแพลตฟอร์ม และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
     noProfile: "แจ้งในข้อความแรกได้เลยว่าใช้แพลตฟอร์มไหน",
     items: {
       upwork: {
@@ -804,7 +804,7 @@ const th: HomeContent = {
       },
       fastwork: {
         audience: "สำหรับลูกค้าในไทย สื่อสารเป็นภาษาไทย",
-        points: ["แพ็กเกจราคาชัดเจน", "เงินถึงฟรีแลนซ์หลังคุณกดรับมอบงาน", "Fastwork ดูแลเอกสารและมีทีมช่วยเหลือ"],
+        points: ["แพ็กเกจราคาชัดเจน", "Fastwork ถือเงินไว้จนคุณได้ตรวจงาน", "Fastwork ดูแลเอกสารและมีทีมช่วยเหลือ"],
         cta: "เปิดโปรไฟล์ Fastwork",
       },
       direct: {
@@ -834,7 +834,7 @@ const th: HomeContent = {
     items: [
       { topic: "", q: "ค่าใช้จ่ายเท่าไร", a: "ขึ้นอยู่กับขอบเขตงาน จึงไม่มีตารางราคาในหน้านี้ เล่ารายละเอียดงานมา แล้วจะได้รับใบเสนอราคาเป็นลายลักษณ์อักษร คุณจ่ายตามใบเสนอราคา งานเพิ่มเติมจะเสนอราคาให้ก่อนเริ่มทำเสมอ" },
       { topic: "", q: "ใช้เวลานานแค่ไหน", a: "ใบเสนอราคาจะระบุกำหนดส่งของแต่ละงวดงาน หากมีอะไรทำให้กำหนดส่งเสี่ยงล่าช้า จะแจ้งให้ทราบล่วงหน้า ไม่ใช่แจ้งในวันครบกำหนด" },
-      { topic: "platforms", q: "จ้างผ่าน Fastwork หรือ Upwork ได้ไหม", a: "ได้ ทั้งสองแพลตฟอร์มจะถือเงินของคุณไว้จนกว่าคุณจะตรวจรับงาน แจ้งมาว่าใช้แพลตฟอร์มไหน แล้วทำสัญญากันบนนั้น" },
+      { topic: "platforms", q: "จ้างผ่าน Fastwork หรือ Upwork ได้ไหม", a: "ได้ ทั้งสองแพลตฟอร์มจะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน แจ้งมาว่าใช้แพลตฟอร์มไหน แล้วทำสัญญากันบนนั้น" },
       { topic: "", q: "โค้ดและดีไซน์เป็นของใคร", a: "เป็นของคุณ โค้ดอยู่ในบัญชีของคุณเอง และคุณจะได้ทุกอย่างที่จำเป็นสำหรับดูแลต่อได้เอง" },
       { topic: "", q: "ใช้ AI เขียนโค้ดหรือไม่", a: "ใช้ และบอกอย่างเปิดเผย เครื่องมือ AI ช่วยให้ร่างและทดสอบได้เร็วขึ้น โดยทุกบรรทัดที่ส่งมอบผ่านการอ่าน ทดสอบ และรับผิดชอบเอง" },
       { topic: "", q: "สื่อสารภาษาอะไรได้บ้าง", a: "ไทย อังกฤษ หรือเยอรมัน ทั้งข้อความ การโทร และตัวเว็บไซต์" },
@@ -853,12 +853,12 @@ const th: HomeContent = {
     lede: "ชัยพล (Chap) รับทำและดูแลเว็บไซต์กับระบบอัตโนมัติขนาดเล็กให้ธุรกิจและองค์กร ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน คุณตรวจรับงานทุกงวดผ่านลิงก์ตัวอย่าง โค้ดอยู่ในบัญชีของคุณเอง และทุกข้อความในหน้านี้มีลิงก์ให้ตรวจสอบได้",
     continue: "คุยต่อบน {platform}",
     closingTitle: "สนใจใช่ไหม คุยต่อบน {platform} ได้เลย",
-    closingBody: "ส่งข้อความหรือคำเชิญมาบนแพลตฟอร์ม ขอบเขตงาน งวดงาน และการชำระเงินทั้งหมดอยู่บน {platform} และเงินของคุณจะปล่อยให้ก็ต่อเมื่อคุณตรวจรับงานแล้ว",
+    closingBody: "ส่งข้อความหรือคำเชิญมาบนแพลตฟอร์ม ขอบเขตงาน งวดงาน และการชำระเงินทั้งหมดอยู่บน {platform} และคุณตรวจงานแต่ละงวดก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
     profile: "เปิดโปรไฟล์ {platform}",
     back: "กลับไปที่ {platform} แล้วส่งข้อความจากหน้าโปรไฟล์หรือประกาศงานของคุณ",
     footer: "หน้านี้ตั้งใจไม่ใส่ช่องทางติดต่อ ก่อนเริ่มสัญญา ทุกอย่างพูดคุยกันบน {platform}",
-    payment: "ชำระเงินตามงวดงาน โดย {platform} จะถือเงินไว้จนกว่าคุณจะตรวจรับงาน",
-    sheetPayment: "จ่ายตามงวดงานที่ตรวจรับแล้ว {platform} จะถือเงินไว้จนกว่าคุณจะตรวจรับงาน",
+    payment: "ชำระเงินตามงวดงาน โดย {platform} จะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
+    sheetPayment: "จ่ายตามงวดงานที่ตรวจรับแล้ว {platform} จะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน",
   },
 };
 

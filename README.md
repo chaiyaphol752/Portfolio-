@@ -23,7 +23,7 @@ Every page exists under `/en`, `/de` and `/th`. Copy is stored locally; nothing 
 
 ## Marketplace editions
 
-Upwork does not allow sharing contact details before a contract starts, including through links on a profile. So this site has a second edition of the home page for use on marketplace profiles and in proposals:
+Upwork does not allow sharing contact details before a contract starts (in a profile, proposal or interview), and a link to a page that shows them counts too. So this site has a second edition of the home page for use on marketplace profiles and in proposals:
 
 - `/en/via/upwork`, `/de/via/upwork`, `/th/via/upwork`
 - `/en/via/fastwork`, `/de/via/fastwork`, `/th/via/fastwork`
