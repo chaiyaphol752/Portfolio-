@@ -13,7 +13,7 @@ export function AboutBrief({ locale, mode = "site" }: { locale: Locale; mode?: H
   const t = common[locale];
 
   return (
-    <section className="container-page section" aria-labelledby="about-brief-title">
+    <section className="later container-page section" aria-labelledby="about-brief-title">
       <div className="grid gap-x-14 gap-y-10 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <h2 id="about-brief-title" className="h1">

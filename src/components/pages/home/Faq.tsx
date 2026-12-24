@@ -14,7 +14,7 @@ export function Faq({ locale, mode = "site" }: { locale: Locale; mode?: HomeMode
   };
 
   return (
-    <section className="border-t border-line" aria-labelledby="faq-title">
+    <section className="later border-t border-line" aria-labelledby="faq-title">
       <div className="container-page section grid gap-x-14 gap-y-8 lg:grid-cols-12">
         <h2 id="faq-title" className="h1 lg:col-span-4">
           {c.title}

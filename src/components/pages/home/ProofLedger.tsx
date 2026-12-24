@@ -32,9 +32,9 @@ export function ProofLedger({ locale, mode = "site" }: { locale: Locale; mode?: 
   const order: ProofId[] = isPlatform(mode) ? ["live", "source", "python", "speed", "security"] : ["live", "site", "source", "python", "speed", "security"];
 
   return (
-    <section className="border-y border-line bg-paper-2" aria-labelledby="proof-title">
+    <section aria-labelledby="proof-title">
       <div className="container-page section">
-        <div className="max-w-[44rem]">
+        <div>
           <h2 id="proof-title" className="h1">
             {interpolate(c.title, { count: order.length })}
           </h2>

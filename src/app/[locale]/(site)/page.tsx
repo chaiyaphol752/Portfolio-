@@ -7,7 +7,6 @@ import { common } from "@/content/common";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { HomeHero } from "@/components/pages/home/HomeHero";
 import { ProofLedger } from "@/components/pages/home/ProofLedger";
-import { ServicesSection } from "@/components/pages/home/ServicesSection";
 import { SelectedWork } from "@/components/pages/home/SelectedWork";
 import { ProcessSection } from "@/components/pages/home/ProcessSection";
 import { PlatformsSection } from "@/components/pages/home/PlatformsSection";
@@ -24,8 +23,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 /**
- * Offer and paperwork, then proof, then the detail a client asks for in order:
- * what, shown where, how it runs, how payment is protected, who, and the first questions.
+ * The offer, walked through building by building; then what exists already, how a job
+ * runs and what is agreed in writing, what can be checked, how payment is protected, who,
+ * and the first questions.
  */
 export default async function HomePage({ params }: Props) {
   const locale = await resolveLocale(params);
@@ -33,10 +33,9 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <HomeHero locale={locale} />
-      <ProofLedger locale={locale} />
-      <ServicesSection locale={locale} />
       <SelectedWork locale={locale} />
       <ProcessSection locale={locale} />
+      <ProofLedger locale={locale} />
       <PlatformsSection locale={locale} />
       <AboutBrief locale={locale} />
       <Faq locale={locale} />

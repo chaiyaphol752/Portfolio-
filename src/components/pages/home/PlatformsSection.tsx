@@ -30,9 +30,9 @@ export function PlatformsSection({ locale }: { locale: Locale }) {
   const anyProfile = platformIds.some((id) => profile.platforms[id]);
 
   return (
-    <section id="platforms" className="border-y border-line bg-paper-2" aria-labelledby="platforms-title">
+    <section id="platforms" className="later border-y border-line bg-paper-2" aria-labelledby="platforms-title">
       <div className="container-page section">
-        <div className="max-w-[44rem]">
+        <div>
           <h2 id="platforms-title" className="h1">
             {c.title}
           </h2>

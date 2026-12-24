@@ -18,7 +18,6 @@ const en = {
     title: "No website too big.",
     lede: "Factory systems, university websites, platforms and large company sites. I'm Chaiyaphol, Chap for short, and I build them in phases, each with its scope in writing and your approval at the end.",
     viewWork: "See the work",
-    process: "How a project runs",
     promises: [
       { when: "Before work starts", what: "A written scope and a quote you agree to" },
       { when: "While I build", what: "A preview link at every milestone" },
@@ -30,12 +29,11 @@ const en = {
   stage: {
     explore: "Look around the site",
     label: "A 3D model of a building site: a factory, a university, a platform and an office tower whose front is a web page, still being put together by a crane.",
-    drag: "Drag to turn the model",
+    drag: "Drag to turn",
     day: "Switch to daylight",
     night: "Switch the lights on",
     dayShort: "Day",
     nightShort: "Night",
-    next: "Next",
   },
   sheet: {
     title: "Scope of work",
@@ -173,7 +171,7 @@ const en = {
     lede: "Large jobs, split into phases. Each phase has its own scope, price and approval, so you never have to commit to everything at once.",
     youGet: "You get",
     fit: "Good fit",
-    example: "Example",
+    example: "Related work",
     items: {
       factory: {
         title: "Factory systems",
@@ -349,7 +347,6 @@ const de: HomeContent = {
     title: "Keine Website ist zu groß.",
     lede: "Fabriksysteme, Hochschul-Websites, Plattformen und große Unternehmensseiten. Ich bin Chaiyaphol, kurz Chap, und baue sie in Phasen – jede mit schriftlichem Leistungsumfang und Ihrer Abnahme am Ende.",
     viewWork: "Arbeiten ansehen",
-    process: "So läuft ein Projekt",
     promises: [
       { when: "Vor Beginn", what: "Leistungsumfang und Angebot schriftlich, mit Ihrer Zustimmung" },
       { when: "Während der Arbeit", what: "Ein Vorschau-Link zu jedem Meilenstein" },
@@ -361,12 +358,11 @@ const de: HomeContent = {
   stage: {
     explore: "Baustelle ansehen",
     label: "Ein 3D-Modell einer Baustelle: eine Fabrik, eine Universität, eine Plattform und ein Büroturm, dessen Fassade eine Webseite ist und an dem noch ein Kran baut.",
-    drag: "Ziehen, um das Modell zu drehen",
+    drag: "Zum Drehen ziehen",
     day: "Auf Tageslicht umschalten",
     night: "Licht einschalten",
     dayShort: "Tag",
     nightShort: "Nacht",
-    next: "Weiter",
   },
   sheet: {
     title: "Leistungsumfang",
@@ -503,7 +499,7 @@ const de: HomeContent = {
     lede: "Große Aufträge, aufgeteilt in Phasen. Jede Phase hat ihren eigenen Umfang, Preis und ihre eigene Abnahme, damit Sie sich nie auf alles auf einmal festlegen müssen.",
     youGet: "Sie bekommen",
     fit: "Passt gut für",
-    example: "Beispiel",
+    example: "Verwandte Arbeit",
     items: {
       factory: {
         title: "Fabriksysteme",
@@ -545,7 +541,7 @@ const de: HomeContent = {
         cta: "Plattform besprechen",
       },
       corporate: {
-        title: "Große Unternehmensseiten",
+        title: "Große Firmen-Websites",
         outcome: "Viele Seiten, mehrere Sprachen und ein Designsystem, das alles zusammenhält.",
         points: [
           "Struktur vor dem Design abgestimmt",
@@ -672,10 +668,9 @@ const th: HomeContent = {
       "ฟรีแลนซ์พัฒนาเว็บในเยอรมนี รับงานใหญ่ทุกประเภท ทั้งระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กร ทำได้ทั้งภาษาไทย อังกฤษ และเยอรมัน แบ่งงานเป็นเฟส มีขอบเขตงานเป็นลายลักษณ์อักษร ตรวจรับเป็นงวด และโค้ดเป็นของคุณ จ้างตรงหรือผ่าน Fastwork และ Upwork ได้",
   },
   hero: {
-    title: "เว็บใหญ่แค่ไหน ก็รับสร้าง",
+    title: "เว็บใหญ่แค่\u2060ไหน ก็รับสร้าง",
     lede: "ระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กรขนาดใหญ่ รับทั้งหมด ชัยพล (Chap) แบ่งงานเป็นเฟส ทุกเฟสมีขอบเขตงานเป็นลายลักษณ์อักษร และคุณตรวจรับก่อนไปต่อ",
     viewWork: "ดูผลงาน",
-    process: "ดูขั้นตอนการทำงาน",
     promises: [
       { when: "ก่อนเริ่มงาน", what: "ขอบเขตงานและใบเสนอราคาเป็นลายลักษณ์อักษร ที่คุณตกลงแล้ว" },
       { when: "ระหว่างทำ", what: "ลิงก์ตัวอย่างให้ตรวจทุกงวดงาน" },
@@ -687,12 +682,11 @@ const th: HomeContent = {
   stage: {
     explore: "สำรวจไซต์งาน",
     label: "โมเดล 3 มิติของไซต์ก่อสร้าง มีโรงงาน มหาวิทยาลัย แพลตฟอร์ม และตึกสำนักงานที่ด้านหน้าเป็นหน้าเว็บ ซึ่งเครนกำลังยกชิ้นส่วนขึ้นไปประกอบ",
-    drag: "ลากเพื่อหมุนโมเดล",
+    drag: "ลากเพื่อหมุน",
     day: "เปลี่ยนเป็นกลางวัน",
     night: "เปิดไฟกลางคืน",
     dayShort: "กลางวัน",
     nightShort: "กลางคืน",
-    next: "ถัดไป",
   },
   sheet: {
     title: "ขอบเขตงาน",
@@ -829,7 +823,7 @@ const th: HomeContent = {
     lede: "งานใหญ่แบ่งเป็นเฟส แต่ละเฟสมีขอบเขตงาน ราคา และการตรวจรับของตัวเอง คุณจึงไม่ต้องตัดสินใจทุกอย่างพร้อมกันในครั้งเดียว",
     youGet: "สิ่งที่ได้รับ",
     fit: "เหมาะกับ",
-    example: "ตัวอย่าง",
+    example: "ผลงานที่เกี่ยวข้อง",
     items: {
       factory: {
         title: "ระบบโรงงาน",

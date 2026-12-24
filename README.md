@@ -1,12 +1,12 @@
 # Chaiyaphol — Freelance web developer
 
-A freelance landing site in English, German and Thai, built for clients who find a freelancer on Upwork, on Fastwork or directly. It leads with the offer, shows a sample of the written scope a client gets before work starts, and backs each claim with a link the visitor can check. Projects are labelled **Live**, **Prototype** or **Experiment**, AI use is stated openly, and every enquiry runs through a real contact pipeline that delivers by email.
+A freelance landing site in English, German and Thai for large projects: factory systems, university websites, platforms and company sites. It opens on a 3D building site that flies from one kind of project to the next, shows real work and a sample of the written scope a client gets before work starts, and backs each claim with a link the visitor can check. Clients can hire directly or through Upwork and Fastwork. Projects are labelled **Live**, **Prototype** or **Experiment**, AI use is stated openly, and every enquiry runs through a real contact pipeline that delivers by email.
 
 Live: https://chap-dev-profi.vercel.app
 
 | Page | Route | What it shows |
 |------|-------|---------------|
-| Home | `/` | Offer, sample scope sheet, checkable proof, services, selected work, process, ways to hire, FAQ |
+| Home | `/` | 3D stage with the four kinds of project, selected work, process with sample scope sheet, checkable proof, ways to hire, FAQ |
 | Work | `/projects` | Live projects, prototypes and experiments (clearly labelled) |
 | About | `/about` | Background, education, languages and how work gets done |
 | Contact | `/contact` | Project enquiry form, email and phone |
@@ -34,7 +34,25 @@ To show "Continue on Upwork / Fastwork" buttons, set the profile URLs in `src/co
 
 ## Design
 
-"Paperwork": the site is a freelancer's project file. A light bond-paper page, blue-black ink, white sheets with a carbon-copy yellow underneath, and one rubber stamp. Semantic tokens live in `src/app/globals.css`; the `.night` class is a dark scope for technical surfaces. Headings use Bai Jamjuree and body text Sarabun (both cover Latin and Thai), self-hosted through `next/font`. Motion respects `prefers-reduced-motion`.
+"Building site": big websites are built like big buildings. Two colours carry everything, marigold `#ffb71b` for the ground and workwear blue `#12224f` for the text and the night; reading sections are cool white. Semantic tokens live in `src/app/globals.css`; `.stage` and `.night` are scopes that remap them. Headings use Mitr, everything else Anuphan (both cover Latin and Thai). The font files are in `src/fonts`, with their licences, so a build needs no font server.
+
+### The 3D stage
+
+`src/components/stage` draws the model behind the opening of the home page with [three.js](https://threejs.org). There are no model files: every building is put together from boxes and cylinders in code.
+
+| File | What it does |
+|------|--------------|
+| `kit.ts` | Paint colours, and a builder that merges primitives into one mesh per material |
+| `buildings.ts` | The factory, the university, the platform, the office tower with its crane, and the trucks |
+| `scene.ts` | Camera views, assembly, day and night, name tags. `views` holds one camera position per stop |
+| `StageCanvas.tsx` | Loads the scene when the browser is idle, links it to scrolling and dragging, day/night switch |
+
+- All text is ordinary HTML and readable before, without and behind the model.
+- `three` is fetched only where a graphics chip exists. Everyone else gets prepared pictures of the same views from `public/stage`.
+- `prefers-reduced-motion` turns it into a still model that changes view without travelling.
+- It stops drawing off screen, runs at half rate on idle phones, and lowers its resolution when frames take too long.
+
+If you change a building, renew the pictures in `public/stage` and the social image `public/og.png`, which show the same model.
 
 ## Before relying on the claims
 
@@ -50,9 +68,9 @@ Page copy is in `src/content/*.ts`, one typed module per page with `en`, `de` an
 
 ## Stack
 
-Next.js (App Router) · React · TypeScript (strict) · Tailwind CSS v4 · Zod · Resend · Neon serverless Postgres (optional) · Python 3 (build-time generator) · Vitest · Playwright · Vercel.
+Next.js (App Router) · React · TypeScript (strict) · Tailwind CSS v4 · Zod · Resend · three.js · Neon serverless Postgres (optional) · Python 3 (build-time generator) · Vitest · Playwright · Vercel.
 
-No UI kit, no animation library. Diagrams are SVG and CSS.
+No UI kit, no animation library. Diagrams are SVG and CSS; the home page model uses three.js.
 
 ## Contact pipeline
 
@@ -153,9 +171,11 @@ src/
     shell/               header, menu, language switcher, command palette, footer
     ui/                  buttons, availability, contact actions, CTA band, stamp
     circuit/             interactive renderer for the generated circuit
+    stage/               3D building site on the home page
     pages/<page>/        components owned by each page
   config/                profile.ts (personal info), pages.ts (routes), evidence.ts (proof links)
   content/               typed EN/DE/TH copy
+  fonts/                 Mitr, Anuphan, Geist Mono (OFL)
   generated/             Python-generated circuit JSON (+ test)
   i18n/                  locales, routing helpers
   lib/                   contact pipeline, GitHub, lab tools, terminal engine, SEO

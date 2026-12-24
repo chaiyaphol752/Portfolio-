@@ -1,35 +1,66 @@
 import type { Locale } from "@/i18n/config";
+import { localizedPath } from "@/i18n/routing";
 import { homeContent } from "@/content/home";
+import { profile } from "@/config/profile";
 import { interpolate } from "@/lib/interpolate";
+import { ScopeSheet } from "./ScopeSheet";
 import { isPlatform, platformLabel, type HomeMode } from "./mode";
 
-/** The order of a project. Numbered because it is a sequence the client moves through. */
+/**
+ * How a job runs, next to the paper that governs it: the five steps on the left (numbered
+ * because the client moves through them in this order) and what is not promised, a sample of the
+ * written scope on the right.
+ */
 export function ProcessSection({ locale, mode = "site" }: { locale: Locale; mode?: HomeMode }) {
   const c = homeContent[locale];
-  const payment = isPlatform(mode) ? interpolate(c.via.payment, { platform: platformLabel(mode) }) : c.process.payment;
+  const platform = isPlatform(mode) ? platformLabel(mode) : null;
+  const payment = platform ? interpolate(c.via.payment, { platform }) : c.process.payment;
 
   return (
-    <section id="process" className="container-page section" aria-labelledby="process-title">
-      <div className="max-w-[44rem]">
-        <h2 id="process-title" className="h1">
-          {c.process.title}
-        </h2>
-        <p className="lede mt-4">{c.process.lede}</p>
+    <section id="process" className="border-t border-line bg-paper-2" aria-labelledby="process-title">
+      <div className="container-page section">
+        <div className="grid gap-x-16 gap-y-14 lg:grid-cols-12">
+          <div className="lg:col-span-6">
+            <h2 id="process-title" className="h1">
+              {c.process.title}
+            </h2>
+            <p className="lede mt-5">{c.process.lede}</p>
+
+            <ol className="mt-10">
+              {c.process.steps.map((step, i) => (
+                <li key={step.title} className="grid grid-cols-[3.4rem_minmax(0,1fr)] border-t-2 border-ink py-5 sm:grid-cols-[4.5rem_minmax(0,1fr)]">
+                  <p aria-hidden className="tabular text-[2.6rem] font-semibold leading-[0.95] [font-family:var(--font-poster)]">
+                    {i + 1}
+                  </p>
+                  <div>
+                    <h3 className="h3">{step.title}</h3>
+                    <p className="mt-1.5 max-w-[52ch] text-ink-2">{step.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="rounded-[10px] bg-marigold px-5 py-4 font-medium">{payment}</p>
+
+            <h3 className="h2 mt-14">{c.services.limits.title}</h3>
+            <ul className="mt-4 border-t border-line">
+              {c.services.limits.items.map((item) => (
+                <li key={item} className="border-b border-line py-3 text-ink-2">
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="lg:col-span-6 lg:pl-4 lg:pt-3">
+            <ScopeSheet
+              t={c.sheet}
+              signName={profile.name}
+              payment={platform ? interpolate(c.via.sheetPayment, { platform }) : c.sheet.payment}
+              contactHref={platform ? undefined : localizedPath(locale, "contact")}
+            />
+          </div>
+        </div>
       </div>
-
-      <ol className="mt-10 grid gap-x-7 md:grid-cols-2 lg:grid-cols-5">
-        {c.process.steps.map((step, i) => (
-          <li key={step.title} className="border-t border-ink pb-7 pt-4">
-            <p aria-hidden className="tabular font-display text-[1.9rem] font-semibold leading-none text-ink-3">
-              {i + 1}
-            </p>
-            <h3 className="h3 mt-3">{step.title}</h3>
-            <p className="mt-2 text-[0.96rem] text-ink-2">{step.body}</p>
-          </li>
-        ))}
-      </ol>
-
-      <p className="mt-2 max-w-[62ch] rounded-[4px] border border-copy-2 bg-copy px-4 py-3 text-[0.98rem]">{payment}</p>
     </section>
   );
 }

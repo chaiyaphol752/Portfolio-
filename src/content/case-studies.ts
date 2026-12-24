@@ -255,7 +255,7 @@ const en: CaseStudiesContent = {
       id: "redesign",
       kind: "concept",
       service: "Website redesign",
-      title: "Redesigning an outdated small-business website",
+      title: "Redesigning an outdated company website",
       tagline: "A concept for turning a slow, hard-to-edit site into a clear, fast one — without losing search visibility or existing links.",
       facts: [
         { label: "Status", value: "Concept — no client, not delivered" },
@@ -270,7 +270,7 @@ const en: CaseStudiesContent = {
         },
         constraints: {
           client: "Existing links and search visibility must survive, and the owner must be able to edit content afterwards.",
-          body: "A redesign that loses inbound links or rankings creates a new problem. The budget suits a small business, existing photography has to be reused, and editing has to work for someone who is not a developer.",
+          body: "A redesign that loses inbound links or rankings creates a new problem. The budget is fixed, existing photography has to be reused, and editing has to work for someone who is not a developer.",
           points: ["Every old URL keeps working or redirects", "Content editing without touching code", "Accessibility as a baseline, not an extra"],
         },
         decision: {
@@ -280,7 +280,7 @@ const en: CaseStudiesContent = {
         },
         architecture: {
           client: "The new site is pre-built for speed, with content edited in a simple editor.",
-          body: "Pages are statically generated from a headless CMS (or Markdown in Git for very small sites). Images are resized at build time. The enquiry form posts to a server function that validates and emails the owner.",
+          body: "Pages are statically generated from a headless CMS (or Markdown in Git where a CMS is not needed). Images are resized at build time. The enquiry form posts to a server function that validates and emails the owner.",
           points: [],
         },
         implementation: {
@@ -628,7 +628,7 @@ const de: CaseStudiesContent = {
       id: "redesign",
       kind: "concept",
       service: "Website-Redesign",
-      title: "Redesign einer veralteten Website für ein kleines Unternehmen",
+      title: "Redesign einer veralteten Unternehmenswebsite",
       tagline: "Ein Konzept, wie aus einer langsamen, schwer pflegbaren Website eine klare, schnelle wird – ohne Sichtbarkeit in Suchmaschinen oder bestehende Links zu verlieren.",
       facts: [
         { label: "Status", value: "Konzept – kein Auftrag, nicht ausgeliefert" },
@@ -643,7 +643,7 @@ const de: CaseStudiesContent = {
         },
         constraints: {
           client: "Bestehende Links und die Sichtbarkeit in Suchmaschinen müssen erhalten bleiben, und Inhalte sollen danach selbst pflegbar sein.",
-          body: "Ein Redesign, das eingehende Links oder Rankings verliert, schafft ein neues Problem. Das Budget passt zu einem kleinen Betrieb, vorhandene Fotos werden weiterverwendet, und die Pflege muss ohne Entwicklungskenntnisse gehen.",
+          body: "Ein Redesign, das eingehende Links oder Rankings verliert, schafft ein neues Problem. Das Budget steht fest, vorhandene Fotos werden weiterverwendet, und die Pflege muss ohne Entwicklungskenntnisse gehen.",
           points: ["Jede alte URL funktioniert weiter oder leitet um", "Inhalte pflegen, ohne Code anzufassen", "Barrierefreiheit als Grundlage, nicht als Extra"],
         },
         decision: {
@@ -653,7 +653,7 @@ const de: CaseStudiesContent = {
         },
         architecture: {
           client: "Die neue Website ist für Geschwindigkeit vorgerendert, Inhalte werden in einem einfachen Editor gepflegt.",
-          body: "Seiten werden statisch aus einem Headless CMS erzeugt (bei sehr kleinen Websites aus Markdown in Git). Bilder werden beim Build skaliert. Das Anfrageformular sendet an eine Serverfunktion, die prüft und den Betrieb per E-Mail informiert.",
+          body: "Seiten werden statisch aus einem Headless CMS erzeugt (oder aus Markdown in Git, wo kein CMS nötig ist). Bilder werden beim Build skaliert. Das Anfrageformular sendet an eine Serverfunktion, die prüft und den Betrieb per E-Mail informiert.",
           points: [],
         },
         implementation: {
@@ -1001,7 +1001,7 @@ const th: CaseStudiesContent = {
       id: "redesign",
       kind: "concept",
       service: "Website Redesign",
-      title: "Redesign เว็บไซต์เก่าของธุรกิจขนาดเล็ก",
+      title: "Redesign เว็บไซต์เก่าของบริษัท",
       tagline: "แนวคิดการเปลี่ยนเว็บที่ช้าและแก้ยาก ให้เป็นเว็บที่ชัดเจนและเร็ว โดยไม่เสียอันดับการค้นหาหรือลิงก์เดิม",
       facts: [
         { label: "สถานะ", value: "แนวคิด ไม่มีลูกค้าจริง ไม่ได้ส่งมอบ" },
@@ -1016,7 +1016,7 @@ const th: CaseStudiesContent = {
         },
         constraints: {
           client: "ลิงก์เดิมและอันดับการค้นหาต้องอยู่ครบ และเจ้าของต้องแก้เนื้อหาเองได้หลังส่งมอบ",
-          body: "Redesign ที่ทำให้ลิงก์หรืออันดับหายเท่ากับสร้างปัญหาใหม่ งบประมาณเหมาะกับธุรกิจขนาดเล็ก ต้องใช้รูปถ่ายเดิม และการแก้เนื้อหาต้องทำได้โดยไม่ต้องเป็นนักพัฒนา",
+          body: "Redesign ที่ทำให้ลิงก์หรืออันดับหายเท่ากับสร้างปัญหาใหม่ งบประมาณกำหนดไว้แล้ว ต้องใช้รูปถ่ายเดิม และการแก้เนื้อหาต้องทำได้โดยไม่ต้องเป็นนักพัฒนา",
           points: ["URL เดิมทุกอันยังใช้ได้หรือ Redirect ไปหน้าใหม่", "แก้เนื้อหาได้โดยไม่แตะโค้ด", "Accessibility เป็นพื้นฐาน ไม่ใช่ของเสริม"],
         },
         decision: {
@@ -1026,7 +1026,7 @@ const th: CaseStudiesContent = {
         },
         architecture: {
           client: "เว็บใหม่สร้างไว้ล่วงหน้าเพื่อความเร็ว และแก้เนื้อหาผ่านหน้าจอแก้ไขที่ใช้ง่าย",
-          body: "หน้าเว็บสร้างแบบ Static จาก Headless CMS (หรือ Markdown ใน Git สำหรับเว็บเล็กมาก) รูปภาพถูกปรับขนาดตอน Build ฟอร์มติดต่อส่งไปยังฟังก์ชันฝั่งเซิร์ฟเวอร์ที่ตรวจข้อมูลและส่งอีเมลถึงเจ้าของ",
+          body: "หน้าเว็บสร้างแบบ Static จาก Headless CMS (หรือ Markdown ใน Git หากไม่จำเป็นต้องใช้ CMS) รูปภาพถูกปรับขนาดตอน Build ฟอร์มติดต่อส่งไปยังฟังก์ชันฝั่งเซิร์ฟเวอร์ที่ตรวจข้อมูลและส่งอีเมลถึงเจ้าของ",
           points: [],
         },
         implementation: {

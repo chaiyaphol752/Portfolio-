@@ -36,7 +36,7 @@ export function Header({ locale, t, brandName, available }: Props) {
   ];
 
   return (
-    <header className="site-header sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-sm">
+    <header data-over-stage={slug === "" || undefined} className="site-header sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-sm">
       <div className="container-page flex h-[var(--header-h)] items-center gap-3">
         <Link href={home} className="flex items-center gap-2.5" aria-label={`${brandName} — ${t.brandLabel}`}>
           <BrandMark className="size-7 shrink-0" />

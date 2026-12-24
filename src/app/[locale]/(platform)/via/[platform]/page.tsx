@@ -12,7 +12,6 @@ import { interpolate } from "@/lib/interpolate";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { HomeHero } from "@/components/pages/home/HomeHero";
 import { ProofLedger } from "@/components/pages/home/ProofLedger";
-import { ServicesSection } from "@/components/pages/home/ServicesSection";
 import { SelectedWork } from "@/components/pages/home/SelectedWork";
 import { ProcessSection } from "@/components/pages/home/ProcessSection";
 import { AboutBrief } from "@/components/pages/home/AboutBrief";
@@ -104,10 +103,9 @@ export default async function PlatformEdition({ params }: Props) {
 
       <main id="main" tabIndex={-1} className="outline-none">
         <HomeHero locale={locale} mode={platform} />
-        <ProofLedger locale={locale} mode={platform} />
-        <ServicesSection locale={locale} mode={platform} />
         <SelectedWork locale={locale} mode={platform} />
         <ProcessSection locale={locale} mode={platform} />
+        <ProofLedger locale={locale} mode={platform} />
         <AboutBrief locale={locale} mode={platform} />
         <Faq locale={locale} mode={platform} />
 
