@@ -4,7 +4,10 @@ import { profile } from "@/config/profile";
 import type { ContactInput } from "./schema";
 
 const enquiryTypeLabel: Record<ContactInput["enquiryType"], string> = {
-  website: "New website",
+  factory: "Factory system",
+  university: "University website",
+  platform: "Platform or web application",
+  corporate: "Large company website",
   redesign: "Redesign of an existing site",
   feature: "New feature or fix",
   automation: "Automation or AI workflow",

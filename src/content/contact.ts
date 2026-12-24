@@ -5,7 +5,7 @@ const en = {
   meta: {
     title: "Start a project",
     description:
-      "Describe your project to Chaiyaphol, freelance web developer: a new website, a redesign, a feature or an automation. You get a reply with questions or a first outline of the scope, in English, German or Thai.",
+      "Describe your project to Chaiyaphol, freelance web developer: a factory system, a university website, a platform or a large company site. You get a reply with questions or a first outline of the scope, in English, German or Thai.",
   },
   hero: {
     eyebrow: "Contact",
@@ -51,7 +51,10 @@ const en = {
     },
     select: "Select…",
     enquiryTypes: {
-      website: "A new website",
+      factory: "A factory or production system",
+      university: "A university or school website",
+      platform: "A platform or web application",
+      corporate: "A large company website",
       redesign: "A redesign of an existing site",
       feature: "A new feature or a fix",
       automation: "An automation or AI workflow",
@@ -96,7 +99,7 @@ const de: ContactContent = {
   meta: {
     title: "Projekt anfragen",
     description:
-      "Beschreiben Sie Ihr Projekt: neue Website, Redesign, neue Funktion oder Automatisierung. Sie bekommen eine Antwort mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs – auf Deutsch, Englisch oder Thai.",
+      "Beschreiben Sie Ihr Projekt: Fabriksystem, Hochschul-Website, Plattform oder große Unternehmensseite. Sie bekommen eine Antwort mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs – auf Deutsch, Englisch oder Thai.",
   },
   hero: {
     eyebrow: "Kontakt",
@@ -142,7 +145,10 @@ const de: ContactContent = {
     },
     select: "Auswählen …",
     enquiryTypes: {
-      website: "Eine neue Website",
+      factory: "Ein System für Fabrik oder Produktion",
+      university: "Eine Hochschul- oder Schul-Website",
+      platform: "Eine Plattform oder Web-Anwendung",
+      corporate: "Eine große Unternehmens-Website",
       redesign: "Redesign einer bestehenden Website",
       feature: "Neue Funktion oder Korrektur",
       automation: "Automatisierung oder KI-Workflow",
@@ -185,7 +191,7 @@ const th: ContactContent = {
   meta: {
     title: "เริ่มโปรเจกต์",
     description:
-      "เล่ารายละเอียดงานของคุณ จะเป็นเว็บไซต์ใหม่ ปรับปรุงเว็บเดิม เพิ่มฟีเจอร์ หรือระบบอัตโนมัติ แล้วรับคำตอบพร้อมคำถามหรือร่างขอบเขตงานเบื้องต้น ภาษาไทย อังกฤษ หรือเยอรมัน",
+      "เล่ารายละเอียดงานของคุณ จะเป็นระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม หรือเว็บองค์กรขนาดใหญ่ แล้วรับคำตอบพร้อมคำถามหรือร่างขอบเขตงานเบื้องต้น ภาษาไทย อังกฤษ หรือเยอรมัน",
   },
   hero: {
     eyebrow: "ติดต่อ",
@@ -231,7 +237,10 @@ const th: ContactContent = {
     },
     select: "เลือก…",
     enquiryTypes: {
-      website: "เว็บไซต์ใหม่",
+      factory: "ระบบโรงงานหรือการผลิต",
+      university: "เว็บมหาวิทยาลัยหรือโรงเรียน",
+      platform: "แพลตฟอร์มหรือเว็บแอปพลิเคชัน",
+      corporate: "เว็บองค์กรขนาดใหญ่",
       redesign: "ปรับปรุงเว็บไซต์เดิม",
       feature: "ฟีเจอร์ใหม่หรืองานแก้ไข",
       automation: "ระบบอัตโนมัติหรือเวิร์กโฟลว์ AI",

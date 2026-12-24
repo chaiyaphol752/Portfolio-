@@ -13,7 +13,7 @@ function form(overrides: Record<string, string> = {}) {
     name: "Ada Lovelace",
     email: "ada@example.com",
     company: "",
-    enquiryType: "website",
+    enquiryType: "factory",
     message: "We need a new website for our association, in German and English.",
     language: "en",
     consent: "on",
@@ -34,7 +34,7 @@ describe("submitContact", () => {
     deliverContact.mockResolvedValue({ ok: true, channels: ["email"], acknowledged: true });
     expect(await submitContact({ status: "idle" }, form())).toEqual({ status: "success", acknowledged: true });
     expect(deliverContact).toHaveBeenCalledTimes(1);
-    expect(deliverContact.mock.calls[0]?.[0]).toMatchObject({ email: "ada@example.com", enquiryType: "website" });
+    expect(deliverContact.mock.calls[0]?.[0]).toMatchObject({ email: "ada@example.com", enquiryType: "factory" });
   });
 
   it("returns field errors without delivering", async () => {

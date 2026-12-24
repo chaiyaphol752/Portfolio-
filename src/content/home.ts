@@ -10,13 +10,13 @@ import type { Localized } from "@/i18n/config";
  */
 const en = {
   meta: {
-    title: "Freelance web developer for multilingual websites and small automations",
+    title: "Big websites, factory systems, university sites and platforms",
     description:
-      "Freelance web developer in Germany. Multilingual websites (English, German, Thai), redesigns, new features and small automations, with a written scope, milestone approvals and code you own. Hire directly or through Upwork or Fastwork.",
+      "Freelance web developer in Germany for large projects: factory systems, university websites, platforms and company sites, in English, German and Thai. Planned in phases, with a written scope, milestone approvals and code you own. Hire directly or through Upwork or Fastwork.",
   },
   hero: {
-    title: "Websites and small automations, with the scope in writing before you pay.",
-    lede: "I'm Chaiyaphol, Chap for short. I build and look after websites and small automations for businesses and associations, in English, German and Thai. You approve each milestone on a preview link, the code ends up in your own account, and every claim on this page links to something you can check.",
+    title: "No website too big.",
+    lede: "Factory systems, university websites, platforms and large company sites. I'm Chaiyaphol, Chap for short, and I build them in phases, each with its scope in writing and your approval at the end.",
     viewWork: "See the work",
     process: "How a project runs",
     promises: [
@@ -25,6 +25,17 @@ const en = {
       { when: "At the end", what: "The code in your own account" },
     ],
     hire: "Hire directly, or through Upwork or Fastwork",
+  },
+  /** Interface text of the 3D model that opens the page. */
+  stage: {
+    explore: "Look around the site",
+    label: "A 3D model of a building site: a factory, a university, a platform and an office tower whose front is a web page, still being put together by a crane.",
+    drag: "Drag to turn the model",
+    day: "Switch to daylight",
+    night: "Switch the lights on",
+    dayShort: "Day",
+    nightShort: "Night",
+    next: "Next",
   },
   sheet: {
     title: "Scope of work",
@@ -42,57 +53,69 @@ const en = {
       date: "Date",
     },
     types: {
-      website: {
-        label: "New website",
-        for: "A business or association that needs a clear, fast site in one language or several.",
+      factory: {
+        label: "Factory system",
+        for: "A manufacturer, workshop or warehouse that runs on paper, spreadsheets and phone calls.",
         youGet: [
-          "Page structure and wording agreed with you first",
-          "A custom design that works on phones",
-          "A contact form that reaches your inbox",
-          "The languages you choose: English, German, Thai",
-          "Launch on your domain, with a short handover guide",
+          "The way work moves through your plant, mapped with you first",
+          "Orders, stock and production status on one screen",
+          "Roles and permissions for each department",
+          "Connections to the systems you already use",
+          "Training notes for the people who use it every day",
         ],
-        build: "First version on a preview link",
-        excluded: ["Domain, hosting and paid tools", "Writing all texts or supplying photos"],
+        build: "First module running with your sample data",
+        excluded: [
+          "Machines, sensors and other hardware",
+          "Licences for third-party software",
+        ],
       },
-      redesign: {
-        label: "Redesign",
-        for: "A site that works but looks dated, loads slowly or breaks on phones.",
+      university: {
+        label: "University website",
+        for: "A university, school or institute with many departments and many people who publish.",
         youGet: [
-          "A review of the current site: what stays, what goes",
-          "A new design and faster pages",
-          "Your existing content carried over",
+          "One structure for faculties, courses, news and staff",
+          "Editing rights for each department",
+          "Search across courses and people",
+          "Several languages, readable with a screen reader",
+          "Existing pages and links carried over",
+        ],
+        build: "First faculty live on a preview link",
+        excluded: [
+          "Writing all texts or supplying photos",
+          "Student records and exam systems",
+        ],
+      },
+      platform: {
+        label: "Platform",
+        for: "A company or founder with a service people sign up for: a marketplace, a booking system, a portal.",
+        youGet: [
+          "User accounts, roles and permissions",
+          "The core flow, such as booking, ordering or publishing",
+          "Payments through an established provider",
+          "An admin area with reports",
+          "Automated tests for everything that touches money or data",
+        ],
+        build: "Core flow working on a preview link",
+        excluded: [
+          "Fees of payment and hosting providers",
+          "Marketing and customer support",
+        ],
+      },
+      corporate: {
+        label: "Company website",
+        for: "A company or group with many pages, products, branches or languages.",
+        youGet: [
+          "Page structure agreed before any design",
+          "One design system for every page",
+          "Content management your team can use",
+          "Several languages, managed in one place",
           "Old links redirected, so nothing breaks",
-          "Launch and a short handover guide",
         ],
-        build: "New design on a preview link, next to the old site",
-        excluded: ["Domain, hosting and paid tools", "New texts or photos beyond what exists"],
-      },
-      feature: {
-        label: "New feature",
-        for: "A Next.js or React project that needs a form, a page, an integration or a fix.",
-        youGet: [
-          "Your existing code read before anything changes",
-          "The feature built the way the project is already written",
-          "Tests for the new behaviour",
-          "A pull request you can review line by line",
-          "Short notes on what changed and why",
+        build: "Main page types on a preview link",
+        excluded: [
+          "Domain, hosting and paid tools",
+          "Writing all texts or supplying photos",
         ],
-        build: "Working feature on a preview link or branch",
-        excluded: ["Rewrites of code outside the feature", "Costs of third-party services"],
-      },
-      automation: {
-        label: "Automation",
-        for: "Repeated manual steps: copying data, checking documents, sending updates.",
-        youGet: [
-          "The manual steps mapped together with you",
-          "A script or workflow that does the repeatable part",
-          "Checks on every input before it is used",
-          "A person approves before anything is sent or posted",
-          "A readable log and notes on how to run it",
-        ],
-        build: "Test run on sample data you provide",
-        excluded: ["Costs of APIs and AI services", "Decisions without a person in the loop"],
       },
     },
     /** The second step takes its title from the selected type's `build` line. */
@@ -146,43 +169,63 @@ const en = {
     },
   },
   services: {
-    title: "What I take on",
-    lede: "Projects of a size one careful developer can finish well. If yours is bigger, I'll say so in my first reply.",
+    title: "What I build",
+    lede: "Large jobs, split into phases. Each phase has its own scope, price and approval, so you never have to commit to everything at once.",
     youGet: "You get",
     fit: "Good fit",
     example: "Example",
     items: {
-      website: {
-        title: "A new website, in the languages your customers read",
-        outcome: "A clear, fast site that explains what you offer and is easy to keep up to date.",
-        points: ["Structure and wording agreed before design", "Custom design, not a bought template", "Works on phones and with screen readers", "Contact form, search-engine basics, launch"],
-        fit: "Shops, restaurants, practices, studios and associations",
-        example: "Wat Charoen Dham e.V., live in German, English and Thai",
-        cta: "Ask about a new website",
-      },
-      redesign: {
-        title: "A redesign of the site you already have",
-        outcome: "The same business, presented properly: a current look, quick pages, working on every screen.",
-        points: ["Honest review of what to keep", "New design and faster pages", "Existing content carried over", "Redirects so old links keep working"],
-        fit: "Sites that still work but no longer represent you",
-        example: "",
-        cta: "Discuss a redesign",
-      },
-      feature: {
-        title: "A feature or fix for an existing project",
-        outcome: "Forms, pages, integrations or repairs, added cleanly to the Next.js or React code you already have.",
-        points: ["Existing code read first", "Changes that follow its conventions", "Tests around the new behaviour", "A pull request you can review"],
-        fit: "Teams and owners with a Next.js or React codebase",
-        example: "The contact pipeline of this site: validation, email delivery, rate limits",
-        cta: "Ask for a feature",
-      },
-      automation: {
-        title: "A small automation, with a person in control",
-        outcome: "The repeatable part of a task done by a script or workflow, with checks, a log and a human approval step.",
-        points: ["Python scripts or n8n workflows", "Connections to APIs, forms and email", "AI only where it earns its place", "Nothing sent or posted without approval"],
-        fit: "Offices drowning in copy-and-paste work",
+      factory: {
+        title: "Factory systems",
+        outcome: "Orders, stock and production status in one place, so the office and the shop floor read the same numbers.",
+        points: [
+          "Dashboards for each line and shift",
+          "Stock and order tracking",
+          "Connections to ERP, spreadsheets and machine data",
+          "Access rights for each department",
+        ],
+        fit: "Manufacturers, workshops and warehouses",
         example: "Invoice automation, a working prototype",
-        cta: "Discuss an automation",
+        cta: "Discuss a factory system",
+      },
+      university: {
+        title: "University websites",
+        outcome: "Faculties, courses, news and staff in one structure that every department can keep up to date itself.",
+        points: [
+          "Own areas for faculties and institutes",
+          "Course and staff directories with search",
+          "Editing rights for each department",
+          "Several languages, readable with a screen reader",
+        ],
+        fit: "Universities, schools, institutes and public bodies",
+        example: "Wat Charoen Dham e.V., live in German, English and Thai",
+        cta: "Discuss a university website",
+      },
+      platform: {
+        title: "Platforms",
+        outcome: "Accounts, orders, payments and an admin side, built so it can keep growing after the first users arrive.",
+        points: [
+          "Sign-up, roles and user accounts",
+          "Booking, ordering and marketplace flows",
+          "Payments through an established provider",
+          "Admin area with reports",
+        ],
+        fit: "Companies and founders with a digital service",
+        example: "The contact pipeline of this site, with public code and tests",
+        cta: "Discuss a platform",
+      },
+      corporate: {
+        title: "Large company websites",
+        outcome: "Many pages, several languages, and one design system that holds them together.",
+        points: [
+          "Structure agreed before design",
+          "One design system for every page",
+          "Content management your team can use",
+          "Old content and links carried over",
+        ],
+        fit: "Companies with many products, branches or languages",
+        example: "",
+        cta: "Discuss a company website",
       },
     },
     limits: {
@@ -249,7 +292,7 @@ const en = {
     title: "Who you'd be working with",
     body: [
       "I'm Chaiyaphol, Chap for short. I came to software from another field, and I say so plainly: I'm one developer, not an agency, and I don't pretend to be a ten-year veteran.",
-      "What I offer instead is careful work on projects of a size I can finish well, and proof for each claim I make. I use AI tools to work faster. I read, test and take responsibility for everything that ships.",
+      "What you get instead: you talk directly to the person who builds it, large jobs are split into phases you can check, and every claim here comes with proof. I use AI tools to work faster. I read, test and take responsibility for everything that ships.",
     ],
     facts: [
       { label: "Based in", value: "Germany" },
@@ -263,6 +306,7 @@ const en = {
     title: "Questions clients ask first",
     /** `topic: "platforms"` marks the question that compares marketplaces; platform editions leave it out. */
     items: [
+      { topic: "", q: "Is my project too big?", a: "No. Factory systems, university websites, platforms and large company sites are what I want to build. A large job is split into phases, each with its own scope, price and approval. If a phase needs more people than me, the scope says so before you agree to it." },
       { topic: "", q: "What will it cost?", a: "It depends on the scope, so there is no price list here. Describe the job and you get a written quote. You pay what the quote says; anything extra is quoted before I start it." },
       { topic: "", q: "How long will it take?", a: "The quote gives a date for each milestone. If something puts a date at risk, you hear about it from me early, not on the deadline." },
       { topic: "platforms", q: "Can we work through Upwork or Fastwork?", a: "Yes. On both, the platform holds your payment, and you review the work before it is released. Tell me which one you use and we set the contract up there." },
@@ -270,19 +314,18 @@ const en = {
       { topic: "", q: "Do you use AI to write code?", a: "Yes, and I'm open about it. AI tools help me draft and test faster. I read, test and take responsibility for every line that ships." },
       { topic: "", q: "Which languages can we work in?", a: "English, German or Thai, for messages, calls and the website itself." },
       { topic: "", q: "What happens after launch?", a: "If something doesn't work the way the scope describes, I fix it. New ideas are new work, and you get a quote first." },
-      { topic: "", q: "Is my project too small or too big?", a: "A one-page site or a single script is fine. Large platforms, big teams and round-the-clock operations are not for me, and I'll tell you so in my first reply." },
     ],
   },
   closing: {
-    title: "Tell me what you need.",
-    body: "A few lines are enough. You get a reply with questions or a first outline of the scope.",
+    title: "What are we building?",
+    body: "A few lines are enough. You get a reply with questions or a first outline of the phases.",
   },
   /** Platform editions (/via/upwork, /via/fastwork): the same work, without contact details. */
   via: {
     metaTitle: "Work samples for {platform} clients",
     metaDescription: "Work samples, services and process of Chaiyaphol, freelance web developer. This edition carries no contact details: before a contract, the conversation stays on {platform}.",
     notice: "{platform} edition. Work samples only: to talk about a project, message me on {platform}.",
-    lede: "I'm Chaiyaphol, Chap for short. I build and look after websites and small automations for businesses and associations, in English, German and Thai. You approve each milestone on a preview link, the code ends up in your own account, and every claim on this page links to something you can check.",
+    lede: "I'm Chaiyaphol, Chap for short. I build factory systems, university websites, platforms and large company sites, in English, German and Thai. The work runs in phases: you approve each milestone on a preview link, and the code ends up in your own account.",
     continue: "Continue on {platform}",
     closingTitle: "Like what you see? Continue on {platform}.",
     closingBody: "Send me a message or an invitation there. Scope, milestones and payment all stay inside {platform}, and you review each milestone before your payment is released.",
@@ -298,13 +341,13 @@ export type HomeContent = typeof en;
 
 const de: HomeContent = {
   meta: {
-    title: "Freelance-Webentwickler für mehrsprachige Websites und kleine Automatisierungen",
+    title: "Große Websites, Fabriksysteme, Hochschulseiten und Plattformen",
     description:
-      "Freelance-Webentwickler in Deutschland. Mehrsprachige Websites (Deutsch, Englisch, Thai), Redesigns, neue Funktionen und kleine Automatisierungen – mit schriftlichem Leistungsumfang, Abnahme je Meilenstein und Code, der Ihnen gehört. Direkt oder über Upwork und Fastwork.",
+      "Freelance-Webentwickler in Deutschland für große Projekte: Systeme für Fabriken, Hochschul-Websites, Plattformen und Unternehmensseiten, auf Deutsch, Englisch und Thai. In Phasen geplant, mit schriftlichem Leistungsumfang, Abnahme je Meilenstein und Code, der Ihnen gehört. Direkt oder über Upwork und Fastwork.",
   },
   hero: {
-    title: "Websites und kleine Automatisierungen – mit schriftlichem Leistungsumfang, bevor Sie zahlen.",
-    lede: "Ich bin Chaiyaphol, kurz Chap. Ich baue und betreue Websites und kleine Automatisierungen für Unternehmen und Vereine – auf Deutsch, Englisch und Thai. Sie nehmen jeden Meilenstein über einen Vorschau-Link ab, der Code liegt am Ende in Ihrem eigenen Konto, und jede Aussage auf dieser Seite führt zu etwas, das Sie selbst prüfen können.",
+    title: "Keine Website ist zu groß.",
+    lede: "Fabriksysteme, Hochschul-Websites, Plattformen und große Unternehmensseiten. Ich bin Chaiyaphol, kurz Chap, und baue sie in Phasen – jede mit schriftlichem Leistungsumfang und Ihrer Abnahme am Ende.",
     viewWork: "Arbeiten ansehen",
     process: "So läuft ein Projekt",
     promises: [
@@ -313,6 +356,17 @@ const de: HomeContent = {
       { when: "Am Ende", what: "Der Code in Ihrem eigenen Konto" },
     ],
     hire: "Direkt beauftragen oder über Upwork und Fastwork",
+  },
+  /** Interface text of the 3D model that opens the page. */
+  stage: {
+    explore: "Baustelle ansehen",
+    label: "Ein 3D-Modell einer Baustelle: eine Fabrik, eine Universität, eine Plattform und ein Büroturm, dessen Fassade eine Webseite ist und an dem noch ein Kran baut.",
+    drag: "Ziehen, um das Modell zu drehen",
+    day: "Auf Tageslicht umschalten",
+    night: "Licht einschalten",
+    dayShort: "Tag",
+    nightShort: "Nacht",
+    next: "Weiter",
   },
   sheet: {
     title: "Leistungsumfang",
@@ -330,57 +384,69 @@ const de: HomeContent = {
       date: "Datum",
     },
     types: {
-      website: {
-        label: "Neue Website",
-        for: "Ein Unternehmen oder Verein, der eine klare, schnelle Website braucht – in einer oder mehreren Sprachen.",
+      factory: {
+        label: "Fabriksystem",
+        for: "Ein Hersteller, eine Werkstatt oder ein Lager, das mit Papier, Tabellen und Telefon arbeitet.",
         youGet: [
-          "Seitenstruktur und Texte vorab mit Ihnen abgestimmt",
-          "Individuelles Design, das auf dem Handy funktioniert",
-          "Kontaktformular, das in Ihrem Postfach ankommt",
-          "Die Sprachen Ihrer Wahl: Deutsch, Englisch, Thai",
-          "Start auf Ihrer Domain, mit kurzer Übergabe-Anleitung",
+          "Der Weg der Arbeit durch Ihren Betrieb, zuerst mit Ihnen erfasst",
+          "Aufträge, Bestand und Produktionsstand auf einem Bildschirm",
+          "Rollen und Rechte für jede Abteilung",
+          "Anbindung an die Systeme, die Sie schon nutzen",
+          "Anleitungen für alle, die täglich damit arbeiten",
         ],
-        build: "Erste Version als Vorschau-Link",
-        excluded: ["Domain, Hosting und kostenpflichtige Tools", "Alle Texte schreiben oder Fotos liefern"],
+        build: "Erstes Modul läuft mit Ihren Beispieldaten",
+        excluded: [
+          "Maschinen, Sensoren und andere Hardware",
+          "Lizenzen für Software von Drittanbietern",
+        ],
       },
-      redesign: {
-        label: "Redesign",
-        for: "Eine Website, die funktioniert, aber veraltet wirkt, langsam lädt oder auf dem Handy hakt.",
+      university: {
+        label: "Hochschul-Website",
+        for: "Eine Hochschule, Schule oder ein Institut mit vielen Abteilungen und vielen Redakteuren.",
         youGet: [
-          "Durchsicht der bestehenden Website: was bleibt, was geht",
-          "Neues Design und schnellere Seiten",
-          "Ihre vorhandenen Inhalte übernommen",
+          "Eine Struktur für Fakultäten, Studiengänge, Neuigkeiten und Personal",
+          "Redaktionsrechte für jede Abteilung",
+          "Suche über Studiengänge und Personen",
+          "Mehrere Sprachen, mit Screenreader lesbar",
+          "Bestehende Seiten und Links übernommen",
+        ],
+        build: "Erste Fakultät als Vorschau-Link",
+        excluded: [
+          "Alle Texte schreiben oder Fotos liefern",
+          "Studierendenverwaltung und Prüfungssysteme",
+        ],
+      },
+      platform: {
+        label: "Plattform",
+        for: "Ein Unternehmen oder Gründer mit einem Dienst, bei dem man sich anmeldet: Marktplatz, Buchungssystem, Portal.",
+        youGet: [
+          "Benutzerkonten, Rollen und Rechte",
+          "Der Kernablauf, etwa Buchen, Bestellen oder Veröffentlichen",
+          "Zahlungen über einen etablierten Anbieter",
+          "Ein Verwaltungsbereich mit Auswertungen",
+          "Automatisierte Tests für alles, was Geld oder Daten berührt",
+        ],
+        build: "Kernablauf funktioniert als Vorschau-Link",
+        excluded: [
+          "Gebühren von Zahlungs- und Hosting-Anbietern",
+          "Marketing und Kundendienst",
+        ],
+      },
+      corporate: {
+        label: "Firmen-Website",
+        for: "Ein Unternehmen oder eine Gruppe mit vielen Seiten, Produkten, Standorten oder Sprachen.",
+        youGet: [
+          "Seitenstruktur vor dem Design abgestimmt",
+          "Ein Designsystem für alle Seiten",
+          "Inhaltspflege, die Ihr Team selbst übernimmt",
+          "Mehrere Sprachen, an einem Ort gepflegt",
           "Alte Links weitergeleitet, damit nichts ins Leere führt",
-          "Start und kurze Übergabe-Anleitung",
         ],
-        build: "Neues Design als Vorschau-Link, parallel zur alten Website",
-        excluded: ["Domain, Hosting und kostenpflichtige Tools", "Neue Texte oder Fotos über den Bestand hinaus"],
-      },
-      feature: {
-        label: "Neue Funktion",
-        for: "Ein Next.js- oder React-Projekt, das ein Formular, eine Seite, eine Anbindung oder eine Korrektur braucht.",
-        youGet: [
-          "Ihr bestehender Code wird gelesen, bevor sich etwas ändert",
-          "Die Funktion so gebaut, wie das Projekt bereits geschrieben ist",
-          "Tests für das neue Verhalten",
-          "Ein Pull Request, den Sie Zeile für Zeile prüfen können",
-          "Kurze Notizen: was sich geändert hat und warum",
+        build: "Die wichtigsten Seitentypen als Vorschau-Link",
+        excluded: [
+          "Domain, Hosting und kostenpflichtige Tools",
+          "Alle Texte schreiben oder Fotos liefern",
         ],
-        build: "Funktionierende Version als Vorschau-Link oder Branch",
-        excluded: ["Umbau von Code außerhalb der Funktion", "Kosten für Dienste von Drittanbietern"],
-      },
-      automation: {
-        label: "Automatisierung",
-        for: "Wiederkehrende Handarbeit: Daten übertragen, Dokumente prüfen, Meldungen verschicken.",
-        youGet: [
-          "Die manuellen Schritte gemeinsam mit Ihnen erfasst",
-          "Ein Skript oder Workflow für den wiederholbaren Teil",
-          "Prüfung jeder Eingabe, bevor sie verwendet wird",
-          "Ein Mensch gibt frei, bevor etwas gesendet oder gebucht wird",
-          "Ein lesbares Protokoll und Hinweise zum Betrieb",
-        ],
-        build: "Testlauf mit Beispieldaten von Ihnen",
-        excluded: ["Kosten für APIs und KI-Dienste", "Entscheidungen ohne menschliche Freigabe"],
       },
     },
     steps: [
@@ -433,43 +499,63 @@ const de: HomeContent = {
     },
   },
   services: {
-    title: "Was ich übernehme",
-    lede: "Projekte in einer Größe, die ein sorgfältiger Entwickler gut zu Ende bringt. Ist Ihres größer, sage ich das in meiner ersten Antwort.",
+    title: "Was ich baue",
+    lede: "Große Aufträge, aufgeteilt in Phasen. Jede Phase hat ihren eigenen Umfang, Preis und ihre eigene Abnahme, damit Sie sich nie auf alles auf einmal festlegen müssen.",
     youGet: "Sie bekommen",
     fit: "Passt gut für",
     example: "Beispiel",
     items: {
-      website: {
-        title: "Eine neue Website – in den Sprachen, die Ihre Kunden lesen",
-        outcome: "Eine klare, schnelle Website, die Ihr Angebot erklärt und sich leicht aktuell halten lässt.",
-        points: ["Struktur und Texte vor dem Design abgestimmt", "Individuelles Design, kein gekauftes Template", "Funktioniert auf dem Handy und mit Screenreadern", "Kontaktformular, SEO-Grundlagen, Livegang"],
-        fit: "Geschäfte, Restaurants, Praxen, Studios und Vereine",
-        example: "Wat Charoen Dham e.V., live auf Deutsch, Englisch und Thai",
-        cta: "Neue Website anfragen",
-      },
-      redesign: {
-        title: "Ein Redesign Ihrer bestehenden Website",
-        outcome: "Dasselbe Unternehmen, richtig präsentiert: zeitgemäßes Bild, schnelle Seiten, auf jedem Bildschirm.",
-        points: ["Ehrliche Durchsicht: was bleiben soll", "Neues Design und schnellere Seiten", "Vorhandene Inhalte übernommen", "Weiterleitungen, damit alte Links funktionieren"],
-        fit: "Websites, die noch laufen, Sie aber nicht mehr gut vertreten",
-        example: "",
-        cta: "Redesign besprechen",
-      },
-      feature: {
-        title: "Eine Funktion oder Korrektur für ein bestehendes Projekt",
-        outcome: "Formulare, Seiten, Anbindungen oder Reparaturen – sauber ergänzt im Next.js- oder React-Code, den Sie schon haben.",
-        points: ["Bestehender Code wird zuerst gelesen", "Änderungen folgen seinen Konventionen", "Tests rund um das neue Verhalten", "Ein Pull Request zum Prüfen"],
-        fit: "Teams und Inhaber mit Next.js- oder React-Code",
-        example: "Die Kontaktstrecke dieser Website: Validierung, E-Mail-Zustellung, Rate-Limits",
-        cta: "Funktion anfragen",
-      },
-      automation: {
-        title: "Eine kleine Automatisierung – mit einem Menschen am Steuer",
-        outcome: "Der wiederholbare Teil einer Aufgabe, erledigt von Skript oder Workflow – mit Prüfungen, Protokoll und menschlicher Freigabe.",
-        points: ["Python-Skripte oder n8n-Workflows", "Anbindung an APIs, Formulare und E-Mail", "KI nur dort, wo sie wirklich hilft", "Nichts wird ohne Freigabe gesendet oder gebucht"],
-        fit: "Büros, die in Kopierarbeit untergehen",
+      factory: {
+        title: "Fabriksysteme",
+        outcome: "Aufträge, Bestand und Produktionsstand an einem Ort, damit Büro und Halle dieselben Zahlen lesen.",
+        points: [
+          "Übersichten für jede Linie und Schicht",
+          "Verfolgung von Bestand und Aufträgen",
+          "Anbindung an ERP, Tabellen und Maschinendaten",
+          "Zugriffsrechte für jede Abteilung",
+        ],
+        fit: "Hersteller, Werkstätten und Lager",
         example: "Rechnungsautomatisierung, ein funktionierender Prototyp",
-        cta: "Automatisierung besprechen",
+        cta: "Fabriksystem besprechen",
+      },
+      university: {
+        title: "Hochschul-Websites",
+        outcome: "Fakultäten, Studiengänge, Neuigkeiten und Personal in einer Struktur, die jede Abteilung selbst aktuell hält.",
+        points: [
+          "Eigene Bereiche für Fakultäten und Institute",
+          "Verzeichnisse für Studiengänge und Personal, mit Suche",
+          "Redaktionsrechte für jede Abteilung",
+          "Mehrere Sprachen, mit Screenreader lesbar",
+        ],
+        fit: "Hochschulen, Schulen, Institute und öffentliche Stellen",
+        example: "Wat Charoen Dham e.V., live auf Deutsch, Englisch und Thai",
+        cta: "Hochschul-Website besprechen",
+      },
+      platform: {
+        title: "Plattformen",
+        outcome: "Konten, Bestellungen, Zahlungen und Verwaltung – so gebaut, dass die Plattform nach den ersten Nutzern weiter wachsen kann.",
+        points: [
+          "Anmeldung, Rollen und Benutzerkonten",
+          "Buchungs-, Bestell- und Marktplatzabläufe",
+          "Zahlungen über einen etablierten Anbieter",
+          "Verwaltungsbereich mit Auswertungen",
+        ],
+        fit: "Unternehmen und Gründer mit einem digitalen Dienst",
+        example: "Die Kontaktstrecke dieser Website, mit öffentlichem Code und Tests",
+        cta: "Plattform besprechen",
+      },
+      corporate: {
+        title: "Große Unternehmensseiten",
+        outcome: "Viele Seiten, mehrere Sprachen und ein Designsystem, das alles zusammenhält.",
+        points: [
+          "Struktur vor dem Design abgestimmt",
+          "Ein Designsystem für alle Seiten",
+          "Inhaltspflege, die Ihr Team selbst übernimmt",
+          "Bestehende Inhalte und Links übernommen",
+        ],
+        fit: "Unternehmen mit vielen Produkten, Standorten oder Sprachen",
+        example: "",
+        cta: "Firmen-Website besprechen",
       },
     },
     limits: {
@@ -536,7 +622,7 @@ const de: HomeContent = {
     title: "Mit wem Sie arbeiten würden",
     body: [
       "Ich bin Chaiyaphol, kurz Chap. Ich bin Quereinsteiger in der Softwareentwicklung und sage das offen: Ich bin ein einzelner Entwickler, keine Agentur, und gebe mich nicht als Veteran mit zehn Jahren Erfahrung aus.",
-      "Dafür bekommen Sie sorgfältige Arbeit an Projekten in einer Größe, die ich gut zu Ende bringe, und einen Nachweis für jede Aussage. Ich nutze KI-Werkzeuge, um schneller zu arbeiten. Ich lese, teste und verantworte alles, was live geht.",
+      "Dafür sprechen Sie direkt mit dem, der baut, große Aufträge sind in prüfbare Phasen aufgeteilt, und jede Aussage hier hat einen Nachweis. Ich nutze KI-Werkzeuge, um schneller zu arbeiten. Ich lese, teste und verantworte alles, was live geht.",
     ],
     facts: [
       { label: "Sitz", value: "Deutschland" },
@@ -549,6 +635,7 @@ const de: HomeContent = {
   faq: {
     title: "Was Auftraggeber zuerst fragen",
     items: [
+      { topic: "", q: "Ist mein Projekt zu groß?", a: "Nein. Fabriksysteme, Hochschul-Websites, Plattformen und große Unternehmensseiten sind genau das, was ich bauen will. Ein großer Auftrag wird in Phasen aufgeteilt, jede mit eigenem Umfang, Preis und eigener Abnahme. Braucht eine Phase mehr Leute als mich, steht das im Leistungsumfang, bevor Sie zustimmen." },
       { topic: "", q: "Was kostet das?", a: "Das hängt vom Umfang ab, deshalb gibt es hier keine Preisliste. Beschreiben Sie die Aufgabe, und Sie bekommen ein schriftliches Angebot. Sie zahlen, was im Angebot steht; alles Weitere wird angeboten, bevor ich damit beginne." },
       { topic: "", q: "Wie lange dauert es?", a: "Das Angebot nennt für jeden Meilenstein einen Termin. Gerät ein Termin in Gefahr, erfahren Sie es früh von mir, nicht erst am Stichtag." },
       { topic: "platforms", q: "Können wir über Upwork oder Fastwork arbeiten?", a: "Ja. Auf beiden hält die Plattform Ihre Zahlung, und Sie prüfen die Arbeit, bevor sie freigegeben wird. Sagen Sie mir, welche Sie nutzen, und wir legen den Vertrag dort an." },
@@ -556,18 +643,17 @@ const de: HomeContent = {
       { topic: "", q: "Nutzen Sie KI beim Programmieren?", a: "Ja, und ich gehe offen damit um. KI-Werkzeuge helfen mir, schneller zu entwerfen und zu testen. Ich lese, teste und verantworte jede Zeile, die live geht." },
       { topic: "", q: "In welchen Sprachen können wir arbeiten?", a: "Deutsch, Englisch oder Thai, für Nachrichten, Gespräche und die Website selbst." },
       { topic: "", q: "Was passiert nach dem Start?", a: "Funktioniert etwas nicht so, wie es im Leistungsumfang steht, behebe ich es. Neue Ideen sind neue Arbeit, dafür bekommen Sie zuerst ein Angebot." },
-      { topic: "", q: "Ist mein Projekt zu klein oder zu groß?", a: "Eine einzelne Seite oder ein einzelnes Skript ist in Ordnung. Große Plattformen, große Teams und Betrieb rund um die Uhr sind nichts für mich, und das sage ich Ihnen in meiner ersten Antwort." },
     ],
   },
   closing: {
-    title: "Sagen Sie mir, was Sie brauchen.",
-    body: "Ein paar Zeilen genügen. Sie bekommen eine Antwort mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs.",
+    title: "Was bauen wir?",
+    body: "Ein paar Zeilen genügen. Sie bekommen eine Antwort mit Rückfragen oder einem ersten Entwurf der Phasen.",
   },
   via: {
     metaTitle: "Arbeitsproben für Auftraggeber auf {platform}",
     metaDescription: "Arbeitsproben, Leistungen und Ablauf von Chaiyaphol, Freelance-Webentwickler. Diese Ausgabe enthält keine Kontaktdaten: Vor einem Vertrag bleibt das Gespräch auf {platform}.",
     notice: "{platform}-Ausgabe. Nur Arbeitsproben: Für ein Projekt schreiben Sie mir bitte auf {platform}.",
-    lede: "Ich bin Chaiyaphol, kurz Chap. Ich baue und betreue Websites und kleine Automatisierungen für Unternehmen und Vereine – auf Deutsch, Englisch und Thai. Sie nehmen jeden Meilenstein über einen Vorschau-Link ab, der Code liegt am Ende in Ihrem eigenen Konto, und jede Aussage auf dieser Seite führt zu etwas, das Sie selbst prüfen können.",
+    lede: "Ich bin Chaiyaphol, kurz Chap. Ich baue Fabriksysteme, Hochschul-Websites, Plattformen und große Unternehmensseiten – auf Deutsch, Englisch und Thai. Die Arbeit läuft in Phasen: Sie nehmen jeden Meilenstein über einen Vorschau-Link ab, und der Code liegt am Ende in Ihrem eigenen Konto.",
     continue: "Weiter auf {platform}",
     closingTitle: "Passt das? Dann weiter auf {platform}.",
     closingBody: "Schreiben Sie mir dort eine Nachricht oder schicken Sie eine Einladung. Leistungsumfang, Meilensteine und Zahlung bleiben auf {platform}, und Sie prüfen jeden Meilenstein, bevor Ihre Zahlung freigegeben wird.",
@@ -581,13 +667,13 @@ const de: HomeContent = {
 
 const th: HomeContent = {
   meta: {
-    title: "ฟรีแลนซ์พัฒนาเว็บ รับทำเว็บไซต์หลายภาษาและระบบอัตโนมัติขนาดเล็ก",
+    title: "รับทำเว็บใหญ่ ระบบโรงงาน เว็บมหาวิทยาลัย และแพลตฟอร์ม",
     description:
-      "ฟรีแลนซ์พัฒนาเว็บในเยอรมนี รับทำเว็บไซต์หลายภาษา (ไทย อังกฤษ เยอรมัน) ปรับปรุงเว็บเดิม เพิ่มฟีเจอร์ และระบบอัตโนมัติขนาดเล็ก มีขอบเขตงานเป็นลายลักษณ์อักษร ตรวจรับงานเป็นงวด และโค้ดเป็นของคุณ จ้างตรงหรือผ่าน Fastwork และ Upwork ได้",
+      "ฟรีแลนซ์พัฒนาเว็บในเยอรมนี รับงานใหญ่ทุกประเภท ทั้งระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กร ทำได้ทั้งภาษาไทย อังกฤษ และเยอรมัน แบ่งงานเป็นเฟส มีขอบเขตงานเป็นลายลักษณ์อักษร ตรวจรับเป็นงวด และโค้ดเป็นของคุณ จ้างตรงหรือผ่าน Fastwork และ Upwork ได้",
   },
   hero: {
-    title: "เว็บไซต์และระบบอัตโนมัติขนาด\u2060เล็ก ตกลงขอบเขตงานเป็นลายลักษณ์\u2060อักษรก่อนจ่ายเงิน",
-    lede: "ชัยพล (Chap) รับทำและดูแลเว็บไซต์กับระบบอัตโนมัติขนาดเล็กให้ธุรกิจและองค์กร ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน คุณตรวจรับงานทุกงวดผ่านลิงก์ตัวอย่าง โค้ดอยู่ในบัญชีของคุณเอง และทุกข้อความในหน้านี้มีลิงก์ให้ตรวจสอบได้",
+    title: "เว็บใหญ่แค่ไหน ก็รับสร้าง",
+    lede: "ระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กรขนาดใหญ่ รับทั้งหมด ชัยพล (Chap) แบ่งงานเป็นเฟส ทุกเฟสมีขอบเขตงานเป็นลายลักษณ์อักษร และคุณตรวจรับก่อนไปต่อ",
     viewWork: "ดูผลงาน",
     process: "ดูขั้นตอนการทำงาน",
     promises: [
@@ -596,6 +682,17 @@ const th: HomeContent = {
       { when: "เมื่อจบงาน", what: "โค้ดอยู่ในบัญชีของคุณเอง" },
     ],
     hire: "จ้างตรง หรือผ่าน Fastwork และ Upwork",
+  },
+  /** Interface text of the 3D model that opens the page. */
+  stage: {
+    explore: "สำรวจไซต์งาน",
+    label: "โมเดล 3 มิติของไซต์ก่อสร้าง มีโรงงาน มหาวิทยาลัย แพลตฟอร์ม และตึกสำนักงานที่ด้านหน้าเป็นหน้าเว็บ ซึ่งเครนกำลังยกชิ้นส่วนขึ้นไปประกอบ",
+    drag: "ลากเพื่อหมุนโมเดล",
+    day: "เปลี่ยนเป็นกลางวัน",
+    night: "เปิดไฟกลางคืน",
+    dayShort: "กลางวัน",
+    nightShort: "กลางคืน",
+    next: "ถัดไป",
   },
   sheet: {
     title: "ขอบเขตงาน",
@@ -613,57 +710,69 @@ const th: HomeContent = {
       date: "วันที่",
     },
     types: {
-      website: {
-        label: "เว็บไซต์ใหม่",
-        for: "ธุรกิจหรือองค์กรที่ต้องการเว็บไซต์ที่ชัดเจนและโหลดเร็ว จะภาษาเดียวหรือหลายภาษาก็ได้",
+      factory: {
+        label: "ระบบโรงงาน",
+        for: "โรงงาน โรงผลิต หรือคลังสินค้าที่ยังทำงานด้วยกระดาษ ไฟล์ตาราง และโทรศัพท์",
         youGet: [
-          "โครงสร้างหน้าและข้อความที่ตกลงร่วมกันก่อน",
-          "ดีไซน์ที่ออกแบบเฉพาะ ใช้งานบนมือถือได้ดี",
-          "แบบฟอร์มติดต่อที่ส่งถึงอีเมลของคุณ",
-          "ภาษาที่เลือกได้ ไทย อังกฤษ เยอรมัน",
-          "เปิดใช้งานบนโดเมนของคุณ พร้อมคู่มือส่งมอบฉบับย่อ",
+          "ไล่ขั้นตอนการทำงานในโรงงานร่วมกับคุณก่อน",
+          "ดูออเดอร์ สต็อก และสถานะการผลิตได้ในหน้าจอเดียว",
+          "กำหนดสิทธิ์การใช้งานแยกตามแผนก",
+          "เชื่อมต่อกับระบบที่ใช้อยู่แล้ว",
+          "คู่มือสำหรับคนที่ใช้งานจริงทุกวัน",
         ],
-        build: "เวอร์ชันแรกบนลิงก์ตัวอย่าง",
-        excluded: ["ค่าโดเมน โฮสติ้ง และเครื่องมือที่มีค่าใช้จ่าย", "การเขียนเนื้อหาทั้งหมดหรือจัดหารูปภาพ"],
+        build: "โมดูลแรกทำงานได้กับข้อมูลตัวอย่างของคุณ",
+        excluded: [
+          "เครื่องจักร เซนเซอร์ และฮาร์ดแวร์อื่น ๆ",
+          "ค่าลิขสิทธิ์ซอฟต์แวร์ภายนอก",
+        ],
       },
-      redesign: {
-        label: "ปรับปรุงเว็บเดิม",
-        for: "เว็บไซต์ที่ยังใช้งานได้ แต่ดูล้าสมัย โหลดช้า หรือแสดงผลบนมือถือไม่ดี",
+      university: {
+        label: "เว็บมหาวิทยาลัย",
+        for: "มหาวิทยาลัย โรงเรียน หรือสถาบันที่มีหลายคณะและมีคนลงข้อมูลหลายคน",
         youGet: [
-          "ตรวจเว็บเดิมว่าอะไรควรเก็บ อะไรควรเปลี่ยน",
-          "ดีไซน์ใหม่และหน้าเว็บที่เร็วขึ้น",
-          "ย้ายเนื้อหาเดิมมาให้ครบ",
+          "โครงสร้างเดียวสำหรับคณะ หลักสูตร ข่าว และบุคลากร",
+          "สิทธิ์แก้ไขเนื้อหาแยกตามหน่วยงาน",
+          "ค้นหาหลักสูตรและบุคลากรได้",
+          "หลายภาษา และรองรับโปรแกรมอ่านหน้าจอ",
+          "ย้ายหน้าและลิงก์เดิมมาให้ครบ",
+        ],
+        build: "คณะแรกเปิดดูได้บนลิงก์ตัวอย่าง",
+        excluded: [
+          "การเขียนเนื้อหาทั้งหมดหรือจัดหารูปภาพ",
+          "ระบบทะเบียนนักศึกษาและระบบสอบ",
+        ],
+      },
+      platform: {
+        label: "แพลตฟอร์ม",
+        for: "บริษัทหรือผู้ก่อตั้งที่มีบริการให้คนสมัครใช้งาน เช่น มาร์เก็ตเพลส ระบบจอง หรือพอร์ทัล",
+        youGet: [
+          "บัญชีผู้ใช้ บทบาท และสิทธิ์การเข้าถึง",
+          "ขั้นตอนหลักของบริการ เช่น จอง สั่งซื้อ หรือลงประกาศ",
+          "รับชำระเงินผ่านผู้ให้บริการที่น่าเชื่อถือ",
+          "หลังบ้านสำหรับผู้ดูแล พร้อมรายงาน",
+          "เทสต์อัตโนมัติในทุกส่วนที่เกี่ยวกับเงินและข้อมูล",
+        ],
+        build: "ขั้นตอนหลักใช้งานได้บนลิงก์ตัวอย่าง",
+        excluded: [
+          "ค่าธรรมเนียมรับชำระเงินและโฮสติ้ง",
+          "งานการตลาดและดูแลลูกค้า",
+        ],
+      },
+      corporate: {
+        label: "เว็บองค์กร",
+        for: "บริษัทหรือกลุ่มบริษัทที่มีหลายหน้า หลายสินค้า หลายสาขา หรือหลายภาษา",
+        youGet: [
+          "ตกลงโครงสร้างหน้าเว็บก่อนเริ่มออกแบบ",
+          "ระบบดีไซน์เดียวที่ใช้กับทุกหน้า",
+          "ระบบจัดการเนื้อหาที่ทีมของคุณใช้เองได้",
+          "หลายภาษา ดูแลได้จากที่เดียว",
           "ตั้งค่าให้ลิงก์เก่ายังใช้งานได้",
-          "เปิดใช้งานพร้อมคู่มือส่งมอบฉบับย่อ",
         ],
-        build: "ดีไซน์ใหม่บนลิงก์ตัวอย่าง เทียบกับเว็บเดิมได้",
-        excluded: ["ค่าโดเมน โฮสติ้ง และเครื่องมือที่มีค่าใช้จ่าย", "เนื้อหาหรือรูปใหม่นอกเหนือจากที่มีอยู่"],
-      },
-      feature: {
-        label: "ฟีเจอร์ใหม่",
-        for: "โปรเจกต์ Next.js หรือ React ที่ต้องการฟอร์ม หน้าใหม่ การเชื่อมต่อระบบ หรือแก้ไขจุดบกพร่อง",
-        youGet: [
-          "อ่านโค้ดเดิมให้เข้าใจก่อนแก้ไข",
-          "เขียนฟีเจอร์ตามแนวทางของโปรเจกต์เดิม",
-          "มีเทสต์สำหรับส่วนที่เพิ่มใหม่",
-          "Pull request ที่ตรวจได้ทีละบรรทัด",
-          "บันทึกสั้น ๆ ว่าเปลี่ยนอะไรและเพราะอะไร",
+        build: "หน้าหลักทุกแบบเปิดดูได้บนลิงก์ตัวอย่าง",
+        excluded: [
+          "ค่าโดเมน โฮสติ้ง และเครื่องมือที่มีค่าใช้จ่าย",
+          "การเขียนเนื้อหาทั้งหมดหรือจัดหารูปภาพ",
         ],
-        build: "ฟีเจอร์ที่ใช้งานได้บนลิงก์ตัวอย่างหรือ branch",
-        excluded: ["การรื้อโค้ดส่วนอื่นนอกฟีเจอร์", "ค่าบริการของระบบภายนอก"],
-      },
-      automation: {
-        label: "ระบบอัตโนมัติ",
-        for: "งานซ้ำ ๆ ที่ทำด้วยมือ เช่น คัดลอกข้อมูล ตรวจเอกสาร หรือส่งแจ้งเตือน",
-        youGet: [
-          "ไล่ขั้นตอนงานเดิมร่วมกับคุณ",
-          "สคริปต์หรือเวิร์กโฟลว์ที่ทำส่วนซ้ำ ๆ แทน",
-          "ตรวจข้อมูลทุกรายการก่อนนำไปใช้",
-          "มีคนอนุมัติก่อนส่งหรือบันทึกจริงทุกครั้ง",
-          "บันทึกการทำงานที่อ่านเข้าใจ และวิธีใช้งาน",
-        ],
-        build: "ทดลองรันกับข้อมูลตัวอย่างของคุณ",
-        excluded: ["ค่า API และบริการ AI", "การตัดสินใจโดยไม่มีคนตรวจ"],
       },
     },
     steps: [
@@ -716,43 +825,63 @@ const th: HomeContent = {
     },
   },
   services: {
-    title: "งานที่รับทำ",
-    lede: "รับงานในขนาดที่นักพัฒนาคนเดียวทำให้เสร็จได้ดี หากงานของคุณใหญ่กว่านั้น จะแจ้งตั้งแต่การตอบกลับครั้งแรก",
+    title: "งานที่รับสร้าง",
+    lede: "งานใหญ่แบ่งเป็นเฟส แต่ละเฟสมีขอบเขตงาน ราคา และการตรวจรับของตัวเอง คุณจึงไม่ต้องตัดสินใจทุกอย่างพร้อมกันในครั้งเดียว",
     youGet: "สิ่งที่ได้รับ",
     fit: "เหมาะกับ",
     example: "ตัวอย่าง",
     items: {
-      website: {
-        title: "เว็บไซต์ใหม่ ในภาษาที่ลูกค้าของคุณอ่าน",
-        outcome: "เว็บไซต์ที่ชัดเจน โหลดเร็ว อธิบายสินค้าหรือบริการได้ตรงจุด และแก้ไขข้อมูลได้ง่าย",
-        points: ["ตกลงโครงสร้างและข้อความก่อนออกแบบ", "ดีไซน์ออกแบบเฉพาะ ไม่ใช่เทมเพลตสำเร็จรูป", "ใช้งานบนมือถือได้ดี และรองรับโปรแกรมอ่านหน้าจอ", "แบบฟอร์มติดต่อ พื้นฐาน SEO และเปิดใช้งานจริง"],
-        fit: "ร้านค้า ร้านอาหาร คลินิก สตูดิโอ และสมาคม",
-        example: "Wat Charoen Dham e.V. เปิดใช้งานจริง 3 ภาษา",
-        cta: "สอบถามเรื่องเว็บไซต์ใหม่",
-      },
-      redesign: {
-        title: "ปรับปรุงเว็บไซต์ที่มีอยู่",
-        outcome: "ธุรกิจเดิมของคุณ ในหน้าตาที่ทันสมัย โหลดเร็ว และแสดงผลได้ดีทุกหน้าจอ",
-        points: ["ตรวจเว็บเดิมตามจริงว่าควรเก็บอะไร", "ดีไซน์ใหม่และหน้าเว็บที่เร็วขึ้น", "ย้ายเนื้อหาเดิมมาให้ครบ", "ตั้งค่าให้ลิงก์เก่ายังใช้งานได้"],
-        fit: "เว็บไซต์ที่ยังใช้ได้ แต่ไม่สะท้อนธุรกิจของคุณแล้ว",
-        example: "",
-        cta: "ปรึกษาเรื่องปรับเว็บ",
-      },
-      feature: {
-        title: "เพิ่มฟีเจอร์หรือแก้ไขโปรเจกต์ที่มีอยู่",
-        outcome: "ฟอร์ม หน้าใหม่ การเชื่อมต่อระบบ หรืองานแก้ไข เพิ่มเข้าไปในโค้ด Next.js หรือ React เดิมอย่างเป็นระเบียบ",
-        points: ["อ่านโค้ดเดิมก่อนลงมือ", "แก้ไขตามแนวทางของโปรเจกต์", "มีเทสต์ครอบคลุมส่วนที่เพิ่ม", "Pull request ที่ตรวจทานได้"],
-        fit: "ทีมหรือเจ้าของโปรเจกต์ที่ใช้ Next.js หรือ React",
-        example: "ระบบติดต่อของเว็บไซต์นี้ ตรวจข้อมูล ส่งอีเมล และจำกัดจำนวนคำขอ",
-        cta: "ขอเพิ่มฟีเจอร์",
-      },
-      automation: {
-        title: "ระบบอัตโนมัติขนาดเล็ก ที่คนยังควบคุมอยู่",
-        outcome: "ให้สคริปต์หรือเวิร์กโฟลว์ทำงานส่วนที่ซ้ำ ๆ โดยมีการตรวจข้อมูล บันทึกการทำงาน และขั้นตอนให้คนอนุมัติ",
-        points: ["สคริปต์ Python หรือเวิร์กโฟลว์ n8n", "เชื่อมต่อ API ฟอร์ม และอีเมล", "ใช้ AI เฉพาะจุดที่ช่วยได้จริง", "ไม่ส่งหรือบันทึกอะไรโดยไม่มีคนอนุมัติ"],
-        fit: "ออฟฟิศที่เสียเวลากับงานคัดลอกข้อมูล",
+      factory: {
+        title: "ระบบโรงงาน",
+        outcome: "ออเดอร์ สต็อก และสถานะการผลิตอยู่ในที่เดียว ออฟฟิศกับหน้างานจึงเห็นตัวเลขชุดเดียวกัน",
+        points: [
+          "แดชบอร์ดแยกตามไลน์ผลิตและกะ",
+          "ติดตามสต็อกและออเดอร์",
+          "เชื่อมต่อ ERP ไฟล์ตาราง และข้อมูลเครื่องจักร",
+          "สิทธิ์การเข้าถึงแยกตามแผนก",
+        ],
+        fit: "โรงงาน โรงผลิต และคลังสินค้า",
         example: "ระบบจัดการใบแจ้งหนี้ ต้นแบบที่ใช้งานได้",
-        cta: "ปรึกษางานระบบอัตโนมัติ",
+        cta: "ปรึกษาระบบโรงงาน",
+      },
+      university: {
+        title: "เว็บมหาวิทยาลัย",
+        outcome: "คณะ หลักสูตร ข่าว และบุคลากรอยู่ในโครงสร้างเดียว ทุกหน่วยงานอัปเดตข้อมูลของตัวเองได้",
+        points: [
+          "พื้นที่แยกสำหรับแต่ละคณะและสถาบัน",
+          "ค้นหาหลักสูตรและบุคลากรได้",
+          "สิทธิ์แก้ไขเนื้อหาแยกตามหน่วยงาน",
+          "หลายภาษา และรองรับโปรแกรมอ่านหน้าจอ",
+        ],
+        fit: "มหาวิทยาลัย โรงเรียน สถาบัน และหน่วยงานรัฐ",
+        example: "Wat Charoen Dham e.V. เปิดใช้งานจริง 3 ภาษา",
+        cta: "ปรึกษาเว็บมหาวิทยาลัย",
+      },
+      platform: {
+        title: "แพลตฟอร์ม",
+        outcome: "บัญชีผู้ใช้ คำสั่งซื้อ การชำระเงิน และหลังบ้าน วางโครงสร้างให้โตต่อได้หลังมีผู้ใช้กลุ่มแรก",
+        points: [
+          "สมัครสมาชิก บทบาท และบัญชีผู้ใช้",
+          "ระบบจอง สั่งซื้อ และมาร์เก็ตเพลส",
+          "รับชำระเงินผ่านผู้ให้บริการที่น่าเชื่อถือ",
+          "หลังบ้านสำหรับผู้ดูแล พร้อมรายงาน",
+        ],
+        fit: "บริษัทและผู้ก่อตั้งที่มีบริการดิจิทัล",
+        example: "ระบบติดต่อของเว็บไซต์นี้ เปิดโค้ดและเทสต์ให้ดูได้",
+        cta: "ปรึกษาแพลตฟอร์ม",
+      },
+      corporate: {
+        title: "เว็บองค์กรขนาดใหญ่",
+        outcome: "หลายหน้า หลายภาษา แต่เป็นเรื่องเดียวกันทั้งเว็บด้วยระบบดีไซน์ชุดเดียว",
+        points: [
+          "ตกลงโครงสร้างก่อนออกแบบ",
+          "ระบบดีไซน์เดียวที่ใช้กับทุกหน้า",
+          "ระบบจัดการเนื้อหาที่ทีมของคุณใช้เองได้",
+          "ย้ายเนื้อหาและลิงก์เดิมมาให้ครบ",
+        ],
+        fit: "บริษัทที่มีหลายสินค้า หลายสาขา หรือหลายภาษา",
+        example: "",
+        cta: "ปรึกษาเว็บองค์กร",
       },
     },
     limits: {
@@ -819,7 +948,7 @@ const th: HomeContent = {
     title: "คนที่คุณจะร่วมงานด้วย",
     body: [
       "ชัยพล (Chap) ย้ายสายงานมาเป็นนักพัฒนาซอฟต์แวร์ และบอกตามตรงว่าเป็นนักพัฒนาคนเดียว ไม่ใช่เอเจนซี และไม่ได้อ้างว่ามีประสบการณ์เป็นสิบปี",
-      "สิ่งที่มอบให้คืองานที่ทำอย่างละเอียด ในขนาดโปรเจกต์ที่ทำให้เสร็จได้ดี พร้อมหลักฐานสำหรับทุกคำกล่าว ใช้เครื่องมือ AI เพื่อให้ทำงานเร็วขึ้น โดยอ่าน ทดสอบ และรับผิดชอบทุกอย่างที่ส่งมอบ",
+      "สิ่งที่คุณได้คือ คุยตรงกับคนที่ลงมือสร้าง งานใหญ่แบ่งเป็นเฟสที่ตรวจสอบได้ และทุกคำกล่าวในหน้านี้มีหลักฐาน ใช้เครื่องมือ AI เพื่อให้ทำงานเร็วขึ้น โดยอ่าน ทดสอบ และรับผิดชอบทุกอย่างที่ส่งมอบ",
     ],
     facts: [
       { label: "อยู่ที่", value: "เยอรมนี" },
@@ -832,6 +961,7 @@ const th: HomeContent = {
   faq: {
     title: "คำถามที่ลูกค้ามักถามก่อน",
     items: [
+      { topic: "", q: "งานใหญ่เกินไปไหม", a: "ไม่ใหญ่เกินไป ระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กรขนาดใหญ่คืองานที่รับ งานใหญ่จะแบ่งเป็นเฟส แต่ละเฟสมีขอบเขตงาน ราคา และการตรวจรับของตัวเอง หากเฟสไหนต้องใช้คนมากกว่าหนึ่งคน จะระบุไว้ในขอบเขตงานก่อนที่คุณจะตกลง" },
       { topic: "", q: "ค่าใช้จ่ายเท่าไร", a: "ขึ้นอยู่กับขอบเขตงาน จึงไม่มีตารางราคาในหน้านี้ เล่ารายละเอียดงานมา แล้วจะได้รับใบเสนอราคาเป็นลายลักษณ์อักษร คุณจ่ายตามใบเสนอราคา งานเพิ่มเติมจะเสนอราคาให้ก่อนเริ่มทำเสมอ" },
       { topic: "", q: "ใช้เวลานานแค่ไหน", a: "ใบเสนอราคาจะระบุกำหนดส่งของแต่ละงวดงาน หากมีอะไรทำให้กำหนดส่งเสี่ยงล่าช้า จะแจ้งให้ทราบล่วงหน้า ไม่ใช่แจ้งในวันครบกำหนด" },
       { topic: "platforms", q: "จ้างผ่าน Fastwork หรือ Upwork ได้ไหม", a: "ได้ ทั้งสองแพลตฟอร์มจะถือเงินไว้ และคุณตรวจงานก่อนที่เงินจะถูกโอนให้ผู้รับงาน แจ้งมาว่าใช้แพลตฟอร์มไหน แล้วทำสัญญากันบนนั้น" },
@@ -839,18 +969,17 @@ const th: HomeContent = {
       { topic: "", q: "ใช้ AI เขียนโค้ดหรือไม่", a: "ใช้ และบอกอย่างเปิดเผย เครื่องมือ AI ช่วยให้ร่างและทดสอบได้เร็วขึ้น โดยทุกบรรทัดที่ส่งมอบผ่านการอ่าน ทดสอบ และรับผิดชอบเอง" },
       { topic: "", q: "สื่อสารภาษาอะไรได้บ้าง", a: "ไทย อังกฤษ หรือเยอรมัน ทั้งข้อความ การโทร และตัวเว็บไซต์" },
       { topic: "", q: "หลังเปิดใช้งานแล้วเป็นอย่างไร", a: "หากมีส่วนใดทำงานไม่ตรงกับขอบเขตงานที่ตกลงไว้ จะแก้ไขให้ ส่วนไอเดียใหม่ถือเป็นงานใหม่ และจะเสนอราคาให้ก่อน" },
-      { topic: "", q: "งานเล็กหรือใหญ่เกินไปไหม", a: "เว็บหน้าเดียวหรือสคริปต์ตัวเดียวก็รับ แต่แพลตฟอร์มขนาดใหญ่ ทีมใหญ่ หรือระบบที่ต้องดูแลตลอด 24 ชั่วโมงไม่ใช่งานที่รับ และจะบอกตั้งแต่การตอบกลับครั้งแรก" },
     ],
   },
   closing: {
-    title: "เล่าให้ฟังว่าต้องการอะไร",
-    body: "ไม่กี่บรรทัดก็พอ จะตอบกลับพร้อมคำถามหรือร่างขอบเขตงานเบื้องต้น",
+    title: "จะสร้างอะไรดี",
+    body: "ไม่กี่บรรทัดก็พอ จะตอบกลับพร้อมคำถามหรือร่างแผนงานแบ่งเฟสเบื้องต้น",
   },
   via: {
     metaTitle: "ตัวอย่างผลงานสำหรับลูกค้าบน {platform}",
     metaDescription: "ตัวอย่างผลงาน บริการ และขั้นตอนการทำงานของชัยพล ฟรีแลนซ์พัฒนาเว็บ หน้านี้ไม่มีช่องทางติดต่อ เพราะก่อนเริ่มสัญญาจะพูดคุยกันบน {platform} เท่านั้น",
     notice: "ฉบับสำหรับ {platform} แสดงเฉพาะตัวอย่างผลงาน หากต้องการคุยงาน กรุณาส่งข้อความผ่าน {platform}",
-    lede: "ชัยพล (Chap) รับทำและดูแลเว็บไซต์กับระบบอัตโนมัติขนาดเล็กให้ธุรกิจและองค์กร ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน คุณตรวจรับงานทุกงวดผ่านลิงก์ตัวอย่าง โค้ดอยู่ในบัญชีของคุณเอง และทุกข้อความในหน้านี้มีลิงก์ให้ตรวจสอบได้",
+    lede: "ชัยพล (Chap) รับทำระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กรขนาดใหญ่ ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน แบ่งงานเป็นเฟส คุณตรวจรับทุกงวดผ่านลิงก์ตัวอย่าง และโค้ดอยู่ในบัญชีของคุณเอง",
     continue: "คุยต่อบน {platform}",
     closingTitle: "สนใจใช่ไหม คุยต่อบน {platform} ได้เลย",
     closingBody: "ส่งข้อความหรือคำเชิญมาบนแพลตฟอร์ม ขอบเขตงาน งวดงาน และการชำระเงินทั้งหมดอยู่บน {platform} และคุณตรวจงานแต่ละงวดก่อนที่เงินจะถูกโอนให้ผู้รับงาน",

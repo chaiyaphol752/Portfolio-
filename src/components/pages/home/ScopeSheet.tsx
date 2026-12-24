@@ -34,7 +34,7 @@ function Row({ label, children }: { label: string; children: React.ReactNode }) 
  * type selected, so it reads the same without JavaScript.
  */
 export function ScopeSheet({ t, signName, payment, contactHref }: Props) {
-  const [selected, setSelected] = useState<SheetType>("website");
+  const [selected, setSelected] = useState<SheetType>(sheetTypes[0]);
   const name = useId();
   const type = t.types[selected];
 

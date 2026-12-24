@@ -3,7 +3,7 @@ import type { Localized } from "@/i18n/config";
 const en = {
   meta: {
     title: "About",
-    description: "Chaiyaphol, freelance web developer in Germany. Came to software from another field; builds and looks after websites and small automations, tested and documented, in English, German and Thai.",
+    description: "Chaiyaphol, freelance web developer in Germany. Came to software from another field; builds factory systems, university websites, platforms and company sites, tested and documented, in English, German and Thai.",
   },
   hero: {
     eyebrow: "About",
@@ -77,7 +77,7 @@ const en = {
   },
   closing: {
     title: "Have a project in mind?",
-    body: "A new website, a redesign, a feature or a small automation. Describe it in a few lines and I'll reply with questions or a first outline of the scope.",
+    body: "A factory system, a university website, a platform or a large company site. Describe it in a few lines and I'll reply with questions or a first outline of the scope.",
   },
 };
 
@@ -86,7 +86,7 @@ export type AboutContent = typeof en;
 const de: AboutContent = {
   meta: {
     title: "Über mich",
-    description: "Chaiyaphol, Freelance-Webentwickler in Deutschland. Quereinsteiger; baut und betreut Websites und kleine Automatisierungen, getestet und dokumentiert, auf Deutsch, Englisch und Thai.",
+    description: "Chaiyaphol, Freelance-Webentwickler in Deutschland. Quereinsteiger; baut Fabriksysteme, Hochschul-Websites, Plattformen und Unternehmensseiten, getestet und dokumentiert, auf Deutsch, Englisch und Thai.",
   },
   hero: {
     eyebrow: "Über mich",
@@ -160,14 +160,14 @@ const de: AboutContent = {
   },
   closing: {
     title: "Haben Sie ein Projekt im Kopf?",
-    body: "Eine neue Website, ein Redesign, eine Funktion oder eine kleine Automatisierung. Beschreiben Sie es in ein paar Zeilen, und ich antworte mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs.",
+    body: "Ein Fabriksystem, eine Hochschul-Website, eine Plattform oder eine große Unternehmensseite. Beschreiben Sie es in ein paar Zeilen, und ich antworte mit Rückfragen oder einem ersten Entwurf des Leistungsumfangs.",
   },
 };
 
 const th: AboutContent = {
   meta: {
     title: "เกี่ยวกับ",
-    description: "ชัยพล นักพัฒนาเว็บอิสระในเยอรมนี เปลี่ยนสายงานมาสู่ซอฟต์แวร์ รับทำและดูแลเว็บไซต์กับระบบอัตโนมัติขนาดเล็ก มีการทดสอบและเอกสารครบ ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน",
+    description: "ชัยพล นักพัฒนาเว็บอิสระในเยอรมนี เปลี่ยนสายงานมาสู่ซอฟต์แวร์ รับทำระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กร มีการทดสอบและเอกสารครบ ทำงานได้ทั้งภาษาไทย อังกฤษ และเยอรมัน",
   },
   hero: {
     eyebrow: "เกี่ยวกับ",
@@ -241,7 +241,7 @@ const th: AboutContent = {
   },
   closing: {
     title: "มีโปรเจกต์ในใจอยู่ไหม",
-    body: "เว็บไซต์ใหม่ ปรับปรุงเว็บเดิม ฟีเจอร์ใหม่ หรือระบบอัตโนมัติขนาดเล็ก เล่ามาสั้น ๆ ไม่กี่บรรทัด แล้วจะตอบกลับพร้อมคำถามหรือโครงร่างขอบเขตงานเบื้องต้น",
+    body: "ระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม หรือเว็บองค์กรขนาดใหญ่ เล่ามาสั้น ๆ ไม่กี่บรรทัด แล้วจะตอบกลับพร้อมคำถามหรือโครงร่างขอบเขตงานเบื้องต้น",
   },
 };
 

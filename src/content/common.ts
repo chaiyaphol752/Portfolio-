@@ -75,7 +75,7 @@ const en = {
     close: "Close",
   },
   footer: {
-    tagline: "Websites and small automations, with the scope in writing.",
+    tagline: "Factory systems, university websites, platforms and company sites. Built in phases, with the scope in writing.",
     explore: "Pages",
     behind: "Behind the work",
     elsewhere: "Elsewhere",
@@ -177,7 +177,7 @@ const de: CommonContent = {
     close: "Schließen",
   },
   footer: {
-    tagline: "Websites und kleine Automatisierungen – mit schriftlichem Leistungsumfang.",
+    tagline: "Fabriksysteme, Hochschul-Websites, Plattformen und Unternehmensseiten. In Phasen gebaut, mit schriftlichem Leistungsumfang.",
     explore: "Seiten",
     behind: "Hinter der Arbeit",
     elsewhere: "Anderswo",
@@ -277,7 +277,7 @@ const th: CommonContent = {
     close: "ปิด",
   },
   footer: {
-    tagline: "เว็บไซต์และระบบอัตโนมัติขนาดเล็ก พร้อมขอบเขตงานเป็นลายลักษณ์อักษร",
+    tagline: "ระบบโรงงาน เว็บมหาวิทยาลัย แพลตฟอร์ม และเว็บองค์กร แบ่งงานเป็นเฟส พร้อมขอบเขตงานเป็นลายลักษณ์อักษร",
     explore: "หน้าหลัก",
     behind: "เบื้องหลังการทำงาน",
     elsewhere: "ช่องทางอื่น",

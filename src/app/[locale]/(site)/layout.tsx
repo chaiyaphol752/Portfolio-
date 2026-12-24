@@ -20,7 +20,7 @@ export default async function SiteLayout({ children, params }: { children: React
     telephone: profile.contact.phone.display,
     address: { "@type": "PostalAddress", addressCountry: "DE" },
     knowsLanguage: ["th", "en", "de"],
-    knowsAbout: ["Web development", "Multilingual websites", "Website redesign", "Next.js", "TypeScript", "Python", "Workflow automation"],
+    knowsAbout: ["Web development", "Multilingual websites", "Platforms and web applications", "Factory and production systems", "University websites", "Next.js", "TypeScript", "Python", "Workflow automation"],
     sameAs: [profile.links.github, profile.links.linkedin, profile.platforms.upwork, profile.platforms.fastwork, ...profile.links.freelance.map((f) => f.url)].filter(Boolean),
   };
 

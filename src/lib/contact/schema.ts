@@ -3,7 +3,7 @@ import * as z from "zod/mini";
 import { locales } from "@/i18n/config";
 
 /** What the visitor wants done. The first four match the scope-sheet types on the home page. */
-export const enquiryTypes = ["website", "redesign", "feature", "automation", "other"] as const;
+export const enquiryTypes = ["factory", "university", "platform", "corporate", "redesign", "feature", "automation", "other"] as const;
 export type EnquiryType = (typeof enquiryTypes)[number];
 
 /**

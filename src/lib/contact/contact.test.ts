@@ -7,7 +7,7 @@ const valid = {
   name: "Ada Lovelace",
   email: "ada@example.com",
   company: "",
-  enquiryType: "website",
+  enquiryType: "factory",
   message: "We need a new website for our association, in German and English.",
   language: "de",
   consent: "on",

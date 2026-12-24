@@ -42,7 +42,7 @@ describe("ContactForm", () => {
   it("offers every enquiry type from the schema", () => {
     renderForm();
     const values = Array.from(field("enquiryType").querySelectorAll("option")).map((o) => o.getAttribute("value"));
-    expect(values).toEqual(["", "website", "redesign", "feature", "automation", "other"]);
+    expect(values).toEqual(["", "factory", "university", "platform", "corporate", "redesign", "feature", "automation", "other"]);
   });
 
   it("preselects the enquiry type from ?type=", () => {
