@@ -14,7 +14,8 @@ interface Props {
 /** Pictures of the same model for visitors without WebGL, in tour order. */
 const stills = ["overview", "overview", "factory", "university", "platform", "corporate"] as const;
 
-const WIDE = 1024;
+/** The same query the stylesheet uses. Comparing widths instead would disagree with it by a scrollbar. */
+const WIDE = "(min-width: 64rem)";
 const HEADER = 64;
 
 /**
@@ -43,8 +44,8 @@ interface TextEdges {
 }
 
 /** Where the model may sit: beside the text on wide screens, above it on phones. */
-function safeAreas(width: number, height: number, text: TextEdges): { overview: SafeArea; close: SafeArea } {
-  if (width >= WIDE) {
+function safeAreas(wide: boolean, width: number, height: number, text: TextEdges): { overview: SafeArea; close: SafeArea } {
+  if (wide) {
     // The crane reaches up into the headline; the tower itself stays below it.
     return {
       overview: [Math.min(0.42, (text.introRight + 16) / width), text.titleBottom / height - 0.03, 1.0, 1.045],
@@ -83,6 +84,7 @@ export function StageCanvas({ tags, t }: Props) {
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const phone = window.matchMedia("(pointer: coarse)").matches || window.innerWidth < 768;
+    const wide = window.matchMedia(WIDE);
     const stops = Array.from(stage.querySelectorAll<HTMLElement>("[data-stop]"));
     const tagEls = Array.from(root.querySelectorAll<HTMLElement>("[data-tag]"));
     const tagWidths = new Map<HTMLElement, number>();
@@ -96,7 +98,7 @@ export function StageCanvas({ tags, t }: Props) {
       if (panel) edges.panelRight = panel.right;
       root.style.setProperty("--intro-top", `${edges.introTop}px`);
       // Name tags need room; on very short phones the buildings speak for themselves.
-      root.toggleAttribute("data-tight", window.innerWidth < WIDE && edges.introTop - edges.titleBottom < 320);
+      root.toggleAttribute("data-tight", !wide.matches && edges.introTop - edges.titleBottom < 320);
       for (const el of tagEls) tagWidths.set(el, (el.firstElementChild as HTMLElement).offsetWidth);
     };
     let scene: StageScene | null = null;
@@ -212,7 +214,7 @@ export function StageCanvas({ tags, t }: Props) {
       try {
         const { StageScene } = await import("./scene");
         if (cancelled) return;
-        scene = new StageScene({ canvas, still: reduced, light: phone, safeAreas: () => safeAreas(canvas.clientWidth, canvas.clientHeight, edges) });
+        scene = new StageScene({ canvas, still: reduced, light: phone, safeAreas: () => safeAreas(wide.matches, canvas.clientWidth, canvas.clientHeight, edges) });
         sceneRef.current = scene;
         scene.goal = reduced ? Math.round(progress()) : progress();
         setMode("live");
